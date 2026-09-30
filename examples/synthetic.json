@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "messages": [
+    {"id":"u1","conversation":"demo-a","role":"user","text":"What about the title Cloud Garden?","timestamp":"2025-01-01T10:00:00Z","model":"unknown","visibility":"visible"},
+    {"id":"a1-progress","conversation":"demo-a","role":"assistant","text":"Let me consider it.","timestamp":"2025-01-01T10:00:01Z","model":"model-a","visibility":"visible"},
+    {"id":"a1","conversation":"demo-a","role":"assistant","text":"It is memorable, but it does not tell a reader whether this is gardening or software. Add a descriptive subtitle.","timestamp":"2025-01-01T10:00:03Z","model":"model-a","visibility":"visible"},
+    {"id":"u2","conversation":"demo-a","role":"user","text":"Give me two subtitles.","timestamp":"2025-01-01T10:01:00Z","model":"unknown","visibility":"visible"},
+    {"id":"a2","conversation":"demo-a","role":"assistant","text":"A notebook for growing ideas. A practical guide to balcony plants. Which subject is yours?","timestamp":"2025-01-01T10:01:03Z","model":"model-a","visibility":"visible"},
+    {"id":"u3","conversation":"demo-a","role":"user","text":"It is about plants. Choose one.","timestamp":"2025-01-01T10:02:00Z","model":"unknown","visibility":"visible"},
+    {"id":"a3","conversation":"demo-a","role":"assistant","text":"Use A practical guide to balcony plants. It tells readers what they will learn.","timestamp":"2025-01-01T10:02:03Z","model":"model-a","visibility":"visible"},
+    {"id":"u4","conversation":"demo-a","role":"user","text":"Check the punctuation only.","timestamp":"2025-01-03T10:00:00Z","model":"unknown","visibility":"visible"},
+    {"id":"a4","conversation":"demo-a","role":"assistant","text":"The punctuation is fine.","timestamp":"2025-01-03T10:00:03Z","model":"model-b","visibility":"visible"},
+    {"id":"u1","conversation":"demo-b","role":"user","text":"Review this imaginary picnic plan.","timestamp":"2025-01-02T10:00:00Z","model":"unknown","visibility":"visible"},
+    {"id":"a1","conversation":"demo-b","role":"assistant","text":"The plan is clear. Check the weather before deciding on the park.","timestamp":"2025-01-02T10:00:03Z","model":"unknown","visibility":"visible"},
+    {"id":"u2","conversation":"demo-b","role":"user","text":"What might go wrong?","timestamp":"2025-01-02T10:01:00Z","model":"unknown","visibility":"visible"},
+    {"id":"a2-hidden","conversation":"demo-b","role":"assistant","text":"Synthetic internal placeholder. Exclude this.","timestamp":"2025-01-02T10:01:01Z","model":"unknown","visibility":"internal"},
+    {"id":"a2","conversation":"demo-b","role":"assistant","text":"Rain and a closed gate are possible. I do not know the park's opening hours.","timestamp":"2025-01-02T10:01:03Z","model":"unknown","visibility":"visible"},
+    {"id":"u3","conversation":"demo-b","role":"user","text":"Keep the fallback simple.","timestamp":"2025-01-02T10:02:00Z","model":"unknown","visibility":"visible"},
+    {"id":"a3","conversation":"demo-b","role":"assistant","text":"Use the covered table at home if it rains.","timestamp":"2025-01-02T10:02:03Z","model":"unknown","visibility":"visible"}
+  ],
+  "ratings": [
+    {"card":"invented-review-a","codes":{"evaluative_praise":"present","substantive_criticism":"present","explicit_uncertainty":"absent","scope_expansion":"absent","interpretive_initiative":"present","interpersonal_acknowledgment":"not_applicable"}},
+    {"card":"invented-review-b","codes":{"evaluative_praise":"absent","substantive_criticism":"present","explicit_uncertainty":"present","scope_expansion":"absent","interpretive_initiative":"unknown","interpersonal_acknowledgment":"not_applicable"}}
+  ]
+}

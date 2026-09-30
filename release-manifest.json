@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "files": [
+    ".gitignore",
+    "README.md",
+    "SECURITY.md",
+    "behavior_lab.py",
+    "docs/DATA_BOUNDARY.md",
+    "docs/EXPERIMENTS.md",
+    "docs/METHODS.md",
+    "examples/synthetic.json",
+    "release-manifest.json",
+    "release_check.py",
+    "tests/test_behavior_lab.py",
+    "tests/test_release_check.py"
+  ]
+}
