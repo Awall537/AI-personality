@@ -5,13 +5,22 @@
     "README.md",
     "SECURITY.md",
     "behavior_lab.py",
+    "build_notebook.py",
     "docs/DATA_BOUNDARY.md",
+    "docs/DESIGN.md",
     "docs/EXPERIMENTS.md",
     "docs/METHODS.md",
+    "docs/RESEARCH.md",
     "examples/synthetic.json",
+    "index.html",
+    "notebook.template.html",
     "release-manifest.json",
     "release_check.py",
+    "research/catalog.json",
+    "research/results.json",
     "tests/test_behavior_lab.py",
+    "tests/test_notebook.py",
+    "tests/test_notebook.js",
     "tests/test_release_check.py"
   ]
 }

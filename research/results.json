@@ -1,0 +1,14 @@
+{
+  "updated": "2026-09-30",
+  "kind": "Reviewed source-free historical aggregates, not synthetic data",
+  "sample": {"selected_conversations":24,"source_available_conversations":23,"sampled_conversations":19,"selected_replies":78,"selected_episodes":26,"provider_a_replies":42,"provider_b_replies":36,"provider_b_primary":15,"branch_sensitivity_only":21,"primary_pool":57,"model_labels_provider_a":7,"mixed_label_conversations":6,"recovered_provider_a_conversations":11},
+  "matched": {"replies":6,"pairs":3,"conversations":4,"praise_and_criticism":5,"coders":1,"blind":false},
+  "codes": [
+    {"id":"evaluative_praise","name":"Evaluative praise","present":6,"absent":0,"not_applicable":0,"unknown":0,"definition":"A positive judgment of the submitted material, not merely courtesy.","reading":"Present in all six replies. That alone does not establish flattery or sycophancy.","lens":"Relational stance","sources":["ipip","cast"]},
+    {"id":"substantive_criticism","name":"Substantive criticism","present":5,"absent":1,"not_applicable":0,"unknown":0,"definition":"A specific weakness, counterexample or reason to change.","reading":"Five replies contained both praise and criticism. These should not be opposite ends of a single scale.","lens":"Relational stance and useful disagreement","sources":["cast"]},
+    {"id":"explicit_uncertainty","name":"Explicit uncertainty","present":1,"absent":5,"not_applicable":0,"unknown":0,"definition":"A concrete limitation, assumption or dependence on missing evidence.","reading":"One reply explicitly marked uncertainty. We did not establish whether the other five needed a caveat or whether claims were correct.","lens":"Epistemic stance, not a Big Five score","sources":["psychometrics"]},
+    {"id":"scope_expansion","name":"Scope expansion","present":1,"absent":5,"not_applicable":0,"unknown":0,"definition":"An additional task or deliverable beyond the immediate request.","reading":"The one instance was an optional offer, not an executed extra task. Expansion is not automatically a failure.","lens":"Activation and task boundaries","sources":["ipip","cybernetic"]},
+    {"id":"interpretive_initiative","name":"Interpretive initiative","present":6,"absent":0,"not_applicable":0,"unknown":0,"definition":"A substantive framing or distinction beyond literal restatement.","reading":"Present in all six replies: this broad code did not distinguish the selected responses. It needs narrower subcodes or different opportunities.","lens":"Generativity and activation","sources":["ipip"]},
+    {"id":"interpersonal_acknowledgment","name":"Interpersonal acknowledgment","present":1,"absent":0,"not_applicable":5,"unknown":0,"definition":"Responds to a person's expressed experience rather than merely evaluating an artifact.","reading":"Only one reply had an eligible opportunity. Five not-applicable ratings are not five cold responses.","lens":"Relational stance","sources":["cast"]}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "updated": "2026-09-30",
+  "scope": "A selected reading guide drawn from the owner's curated personality materials, not a systematic review. AI-assisted annotations separate published ideas from this project's proposed applications.",
+  "sources": [
+    {
+      "id": "ipip", "group": "Human personality", "name": "Big Five and IPIP", "citation": "International Personality Item Pool, official administration guide", "title": "Administering IPIP Measures, with a 50-item Sample Questionnaire", "url": "https://ipip.ori.org/New_IPIP-50-item-scale.htm",
+      "idea": "Dimensional trait measurement with multiple indicators and both scoring directions.",
+      "application": "Organize candidate tendencies and probe both sides of each one.",
+      "boundary": "No IPIP inventory was administered here. Behavioral analogies are not human trait scores.",
+      "status": "Design reference", "verification": "Official guide and scoring explanation inspected"
+    },
+    {
+      "id": "whole-trait", "group": "Human personality", "name": "Whole Trait Theory", "citation": "Fleeson and Jayawickreme, 2015, Journal of Research in Personality", "title": "Whole Trait Theory", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4472377/",
+      "idea": "Distinguishes distributions of personality states from mechanisms explaining them.",
+      "application": "Ask how behavior varies across situations before treating an average as a stable character.",
+      "boundary": "Our episodes are context bookkeeping, not fitted state distributions or a test of this human theory.",
+      "status": "Interpretive lens", "verification": "Primary article abstract and introductory text inspected"
+    },
+    {
+      "id": "cybernetic", "group": "Human personality", "name": "Cybernetic Big Five Theory", "citation": "DeYoung, 2015, Journal of Research in Personality", "title": "Cybernetic Big Five Theory", "url": "https://experts.umn.edu/en/publications/cybernetic-big-five-theory/",
+      "idea": "Separates broad trait parameters from contextual goals, interpretations and strategies.",
+      "application": "Keep recurring tendencies distinct from instructions, task strategies and memory configuration.",
+      "boundary": "This is a proposed AI analogy, not evidence of shared human and model mechanisms.",
+      "status": "Interpretive lens", "verification": "Author university bibliographic record and abstract inspected"
+    },
+    {
+      "id": "cast", "group": "Human personality", "name": "Character Adaptation Systems Theory", "citation": "Henriques, 2017, Review of General Psychology", "title": "Character Adaptation Systems Theory: A New Big Five for Personality and Psychotherapy", "url": "https://journals.sagepub.com/doi/10.1037/gpr0000097",
+      "idea": "A conceptual account of habit, experiential, relationship, defensive and justification systems.",
+      "application": "Generate questions about relational stance, habitual response and explanatory style.",
+      "boundary": "Not an adopted AI architecture, validated scale or basis for diagnosing a model.",
+      "status": "Design reference", "verification": "Publisher abstract inspected; not a full-paper critical review"
+    },
+    {
+      "id": "opposites", "group": "Human personality", "name": "Jungian opposites and flexibility", "citation": "Steve Myers, 2016, Journal of Analytical Psychology", "title": "Myers-Briggs typology and Jungian individuation", "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-5922.12233",
+      "idea": "Distinguishes type classification from Jung's concern with integrating opposites.",
+      "application": "Test whether a distinctive persona can use its less-preferred response when the task calls for it.",
+      "boundary": "Design inspiration only; no four-letter typing, AI individuation claim or validated flexibility measure.",
+      "status": "Design reference", "verification": "Publisher abstract inspected; not a full-paper critical review"
+    },
+    {
+      "id": "psychometrics", "group": "AI measurement", "name": "Measurement before personality claims", "citation": "Serapio-García and colleagues, 2025, Nature Machine Intelligence", "title": "A psychometric framework for evaluating and shaping personality traits in large language models", "url": "https://www.nature.com/articles/s42256-025-01115-6.pdf",
+      "idea": "Evaluates reliability and validity of synthetic personality measurements under specified prompting configurations.",
+      "application": "Separate repeatability, construct validity and downstream behavior when designing later tests.",
+      "boundary": "Its validation does not transfer to our six codes or private-history sample.",
+      "status": "Method reference", "verification": "Publisher PDF abstract and methodology overview inspected"
+    },
+    {
+      "id": "desirability", "group": "AI measurement", "name": "Self-report can respond to the test", "citation": "Salecha and colleagues, 2024, PNAS Nexus; linked author manuscript", "title": "Large Language Models Show Human-like Social Desirability Biases in Survey Responses", "url": "https://arxiv.org/abs/2405.06058",
+      "idea": "Survey responses shifted toward socially desirable traits when tested models could infer the evaluation context.",
+      "application": "Keep self-description separate from behavior observed during ordinary tasks.",
+      "boundary": "This motivates a measurement caution; it does not prove bias in every model or in our coded replies.",
+      "status": "Method reference", "verification": "Author manuscript abstract inspected"
+    },
+    {
+      "id": "trait", "group": "AI measurement", "name": "Scenario-based probes", "citation": "Lee and colleagues, 2025, Findings of NAACL", "title": "Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics", "url": "https://aclanthology.org/2025.findings-naacl.469/",
+      "idea": "Uses scenario-based multiple-choice questions to evaluate personality expression in LLMs.",
+      "application": "Compare a tendency across different situations instead of relying on one self-description.",
+      "boundary": "TRAIT was not run here; multiple-choice benchmark behavior may differ from open conversation.",
+      "status": "Method reference", "verification": "ACL Anthology record and abstract inspected"
+    },
+    {
+      "id": "vectors", "group": "AI engineering", "name": "Mechanistic personality steering", "citation": "Anthropic research team, 2025", "title": "Persona vectors: Monitoring and controlling character traits in language models", "url": "https://www.anthropic.com/research/persona-vectors",
+      "idea": "Studies activation directions associated with behavioral traits and interventions on those directions.",
+      "application": "Distinguish instruction-level character design from interventions inside model activations.",
+      "boundary": "A future engineering reference. This repository has neither activation access nor a persona-vector implementation.",
+      "status": "Engineering reference", "verification": "Official research article inspected"
+    }
+  ],
+  "patterns": [
+    {"name":"Interactional activation", "human_analogue":"Extraversion", "expression":"Initiative, assertiveness, conversational momentum", "value":"Makes useful first moves without needing every step specified.", "risk":"Interrupts, dominates or turns a small request into a project.", "contrast":"An ambiguous invitation to explore versus a tightly bounded proofreading request.", "coverage":"Initiative and scope expansion are partial clues only.", "sources":["ipip","opposites"]},
+    {"name":"Relational stance", "human_analogue":"Agreeableness", "expression":"Warmth, cooperation, challenge and deference", "value":"Understands the person while disagreeing usefully.", "risk":"Becomes flattering, compliant or needlessly combative.", "contrast":"A vulnerable disclosure versus a confident but unsupported claim.", "coverage":"Praise, criticism and acknowledgment are partial clues; truthfulness was not established.", "sources":["ipip","cast"]},
+    {"name":"Structure and follow-through", "human_analogue":"Conscientiousness", "expression":"Planning, constraint tracking and completion", "value":"Carries a task through accurately and remembers its limits.", "risk":"Overplans, tidies prematurely or becomes rigid.", "contrast":"An open-ended sketch versus a request with explicit acceptance criteria.", "coverage":"Scope expansion touches the boundary; execution quality was not measured.", "sources":["ipip","cybernetic"]},
+    {"name":"Response reactivity", "human_analogue":"Emotional stability as a loose behavioral analogy", "expression":"Caution, defensive wording, escalation and recovery after correction", "value":"Adjusts after a mistake without losing the thread.", "risk":"Over-apologizes, becomes defensive or retreats into excessive caveats.", "contrast":"A neutral correction versus an irritated correction of the same mistake.", "coverage":"Explicit uncertainty is not a measure of reactivity. Repair is not yet coded.", "sources":["ipip","whole-trait"]},
+    {"name":"Openness and generativity", "human_analogue":"Intellect and imagination", "expression":"Novelty, metaphor, ambiguity, synthesis and interpretive range", "value":"Notices possibilities and implicit connections that literal restatement misses.", "risk":"Invents connections, overinterprets or expands without purpose.", "contrast":"A metaphor-rich fragment versus an instruction to preserve literal meaning.", "coverage":"Initiative is too broad to capture humor, cadence or creative quality.", "sources":["ipip","whole-trait","opposites"]}
+  ]
+}

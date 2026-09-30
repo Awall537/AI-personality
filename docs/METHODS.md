@@ -1,5 +1,9 @@
 # Methods and coding rules
 
+## Relation to personality research
+
+The [curated research guide](RESEARCH.md) supplies theoretical and measurement references; [the design brief](DESIGN.md) records project-specific adaptations. The six codes below were analyst-chosen descriptions of visible behavior. No Big Five, IPIP, MBTI, PID-5 or other personality inventory was administered. Connecting a code to a personality concept is a retrospective interpretive mapping, not evidence that the concept has been measured or validated.
+
 ## What is being measured
 
 Expressed assistant behavior in an interaction, not a human personality, consciousness, diagnosis, or stable inner identity. Behavioral variation is an observation; attributing it to model, instructions, task, personalization, or time is a separate inference.

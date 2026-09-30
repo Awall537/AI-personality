@@ -4,7 +4,18 @@ A small research and engineering workbench for studying how an AI collaborator's
 
 The practical aim is to engineer a collaborator with a recognizable character: initiative, warmth, humor, interpretive range, restraint, and the ability to disagree usefully. The current work starts with a narrower question: **what variation can we actually observe, and what evidence would explain it?**
 
-This repository contains a portable analysis kernel, synthetic examples, tests, and methods. It does **not** contain the private conversation dataset, source-linked observations, transcripts, personal profiles, or raw exports. It is not a trained personality model or a validated personality test.
+This repository contains a curated research guide, personality design material, an offline results notebook, a portable analysis kernel, synthetic examples, tests, and methods. It does **not** contain the private conversation dataset, source-linked observations, transcripts, personal profiles, or raw exports. It is not a trained personality model or a validated personality test.
+
+## Start with the research and results
+
+- [Curated personality research](docs/RESEARCH.md): nine selected sources, what we borrow, how we propose to use it, and the limits. Big Five/IPIP, Whole Trait Theory, Cybernetic Big Five Theory, CAST, Jungian flexibility, and AI measurement/steering research.
+- [Personality design and material lineage](docs/DESIGN.md): what comes from the owner's curated material, the five-domain pattern map, and the uncovered character-engineering questions.
+- [Experiment results](docs/EXPERIMENTS.md): what the two pilots found and what remains unknown.
+- [Methods](docs/METHODS.md): the observable behavior codes actually used—not retroactive Big Five scores.
+
+For the visual version, download this repository with **Code → Download ZIP**, extract it, and open **index.html** in a browser. The page is self-contained and works offline, including research filters and explanatory charts. Keep the extracted folder together for links to the Markdown documentation. GitHub displays HTML source rather than running the viewer; no public hosting is enabled.
+
+The notebook connects research → methods → findings → candidate personality designs. It contains reviewed source-free aggregates, not transcripts, row-level observations or an invented model leaderboard.
 
 ## Try it
 
@@ -12,11 +23,16 @@ Python 3.10 or newer; standard library only. No installation, API key, model cal
 
 ```sh
 python3 behavior_lab.py --input examples/synthetic.json
+python3 build_notebook.py --check
 python3 -m unittest discover -s tests -v
 python3 release_check.py
 ```
 
 The example is invented. Its numbers demonstrate the code; they are not historical findings.
+
+Optional developer check with Node.js: `node tests/test_notebook.js` exercises filter and internal-link logic with isolated mock elements. It is not a rendered-browser test. Visual browser QA remains pending; the local-file preview was blocked in the authoring environment.
+
+The reading guide and viewer are generated from `research/catalog.json`, `research/results.json`, and `notebook.template.html`. After a reviewed edit to those files, run `python3 build_notebook.py`, then the checks above. Do not edit generated `index.html` or `docs/RESEARCH.md` directly. The historical aggregates were manually reviewed against protected local summaries; the builder does not access the private dataset.
 
 ## What it does
 
