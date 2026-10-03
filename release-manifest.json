@@ -11,6 +11,9 @@
     "docs/behavior-counts.svg",
     "docs/sample-composition.svg",
     "docs/model-labels.svg",
+    "docs/behavior-profile.svg",
+    "docs/behavior-radar.svg",
+    "docs/sample-donut.svg",
     "docs/charts.html",
     "docs/DATA_BOUNDARY.md",
     "docs/DESIGN.md",
@@ -27,6 +30,7 @@
     "tests/test_behavior_lab.py",
     "tests/test_notebook.py",
     "tests/test_notebook.js",
+    "tests/test_page_charts.js",
     "tests/test_charts.py",
     "tests/test_release_check.py"
   ]

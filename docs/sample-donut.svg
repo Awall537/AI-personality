@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="740" viewBox="0 0 720 740" role="img" aria-labelledby="sample-donut-title sample-donut-desc">
+<title id="sample-donut-title">What is in the historical sample?</title><desc id="sample-donut-desc">Reply counts in three disjoint categories. The six coded replies are a subset, not the whole sample.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172d30">
+<text x="30" y="42" font-size="30" text-anchor="start" >What is in the historical sample?</text>
+<text x="30" y="83" font-size="26" text-anchor="start" >All sampled replies · mutually exclusive slices</text>
+<path data-slice="0" data-count="42" d="M360,166A144,144 0 1 1 325.539,449.816" fill="none" stroke="#2466ae" stroke-width="70"/>
+<path data-slice="1" data-count="15" d="M325.539,449.816A144,144 0 0 1 217.05,327.357" fill="none" stroke="#b54831" stroke-width="70"/>
+<path data-slice="2" data-count="21" d="M217.05,327.357A144,144 0 0 1 360,166" fill="none" stroke="#c2c9d1" stroke-width="70"/>
+<text x="360" y="312" font-size="48" text-anchor="middle" >78</text>
+<text x="360" y="348" font-size="26" text-anchor="middle" >replies</text>
+<rect x="40" y="532" width="22" height="22" fill="#2466ae"/>
+<text x="78" y="553" font-size="26" text-anchor="start" >GPT primary</text>
+<text x="677" y="553" font-size="26" text-anchor="end" >42 / 78 · 54%</text>
+<rect x="40" y="584" width="22" height="22" fill="#b54831"/>
+<text x="78" y="605" font-size="26" text-anchor="start" >Claude primary</text>
+<text x="677" y="605" font-size="26" text-anchor="end" >15 / 78 · 19%</text>
+<rect x="40" y="636" width="22" height="22" fill="#c2c9d1"/>
+<text x="78" y="657" font-size="26" text-anchor="start" >Claude branch ambiguous</text>
+<text x="677" y="657" font-size="26" text-anchor="end" >21 / 78 · 27%</text>
+<text x="30" y="715" font-size="24" text-anchor="start" >Sample composition, not personality or performance.</text>
+</g></svg>

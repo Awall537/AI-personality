@@ -53,13 +53,59 @@ class ChartTests(unittest.TestCase):
     def test_page_and_svg_share_same_specification(self):
         fragment = build_charts.build(self.results, (ROOT / 'charts.template.html').read_text())['docs/charts.html']
         payload = fragment.split('id="personality-chart-data">', 1)[1].split('</script>', 1)[0]
-        self.assertEqual(json.loads(payload), build_charts.specifications(self.results))
+        self.assertEqual(json.loads(payload), build_charts.profile_specification(self.results))
         self.assertNotIn('{{CHART_DATA}}', fragment)
 
     def test_bad_label_count_rejected(self):
         self.results['sample']['mixed_label_conversations'] = 12
         with self.assertRaises(ValueError):
             build_charts.specifications(self.results)
+
+    def test_provider_rates_and_denominators(self):
+        spec = build_charts.profile_specification(self.results)
+        self.assertEqual([g['replies'] for g in spec['series']], [2, 4])
+        self.assertEqual([g['conversations'] for g in spec['series']], [2, 2])
+        self.assertEqual([[p['percent'] for p in g['points']] for g in spec['series']], [[100,100,50,0,50],[100,100,100,25,0]])
+        self.assertEqual(sum(s['count'] for s in spec['sample']), spec['sample_total'])
+
+    def test_provider_counts_reconstruct_all_codes(self):
+        for code in self.results['codes']:
+            for state in build_charts.STATES:
+                self.assertEqual(sum(g['codes'][code['id']][state] for g in self.results['provider_profiles']['groups']), code[state])
+
+    def test_bad_provider_aggregate_rejected(self):
+        self.results['provider_profiles']['groups'][0]['codes']['scope_expansion']['present'] += 1
+        with self.assertRaises(ValueError):
+            build_charts.profile_specification(self.results)
+
+    def test_missing_opportunity_is_not_a_zero_profile_axis(self):
+        for group in build_charts.profile_specification(self.results)['series']:
+            self.assertNotIn('interpersonal_acknowledgment', [p['key'] for p in group['points']])
+        self.results['provider_profiles']['groups'][0]['codes']['explicit_uncertainty']['absent'] -= 1
+        self.results['provider_profiles']['groups'][0]['codes']['explicit_uncertainty']['not_applicable'] += 1
+        code = next(c for c in self.results['codes'] if c['id'] == 'explicit_uncertainty')
+        code['absent'] -= 1
+        code['not_applicable'] += 1
+        with self.assertRaises(ValueError):
+            build_charts.profile_specification(self.results)
+
+    def test_line_and_radar_marks_equal_same_rates(self):
+        spec = build_charts.profile_specification(self.results)
+        for radar in (False, True):
+            markup = build_charts.profile_svg(spec, radar=radar)
+            tree = ET.fromstring(markup)
+            marks = tree.findall('.//*[@data-percent]')
+            self.assertEqual(len(marks), 10)
+            self.assertEqual([float(n.attrib['data-percent']) for n in marks], [p['percent'] for g in spec['series'] for p in g['points']])
+            self.assertEqual(len(tree.findall('.//*[@data-profile]')), 2)
+            for prohibited in ('<script', 'href=', '<image', '/Users/'):
+                self.assertNotIn(prohibited, markup)
+
+    def test_pie_is_disjoint_sample_counts_not_behavior_codes(self):
+        spec = build_charts.profile_specification(self.results)
+        tree = ET.fromstring(build_charts.sample_donut_svg(spec))
+        slices = tree.findall('.//*[@data-slice]')
+        self.assertEqual([int(n.attrib['data-count']) for n in slices], [42,15,21])
 
 
 if __name__ == '__main__':

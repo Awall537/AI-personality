@@ -12,8 +12,8 @@
 .study-figure{margin:0 0 44px;max-width:760px}.study-figure svg{display:block;width:100%;height:auto}.study-figure figcaption{margin-top:14px;max-width:75ch}.study-figure+.study-figure{padding-top:30px;border-top:1px solid var(--line)}
 </style></head><body>
 <a class="skip" href="#main">Skip to the notebook</a>
-<header class="top"><div class="shell"><span>AI PERSONALITY / RESEARCH NOTEBOOK</span><span>EDITION 01 · 2026-09-30</span></div></header>
-<main id="main"><div class="shell hero"><span class="status">Exploratory research · two completed pilots</span><h1>AI behavior:<br>the first results.</h1><p class="intro">What did the assistants actually do? Three bar charts show the observed behavior, the sample behind it, and a limitation of comparing models.</p><p>The practical aim is still to engineer a distinctive collaborator. These first studies help us decide what to measure next; they are not personality scores.</p><div class="actions"><a class="button" href="#results">See the charts</a><a class="button secondary" href="#research">Explore the research</a></div></div>
+<header class="top"><div class="shell"><span>AI PERSONALITY / RESEARCH NOTEBOOK</span><span>EDITION 01 · 2026-10-03</span></div></header>
+<main id="main"><div class="shell hero"><span class="status">Exploratory research · two completed pilots</span><h1>AI behavior:<br>the first results.</h1><p class="intro">What did the assistants actually do? Profile lines and a radar show how two small samples differ across measured behaviors. A donut shows what is in the larger sample.</p><p>The practical aim is still to engineer a distinctive collaborator. These first studies help us decide what to measure next; they are not personality scores.</p><div class="actions"><a class="button" href="#results">See the charts</a><a class="button secondary" href="#research">Explore the research</a></div></div>
 <nav class="nav" aria-label="Notebook sections"><div class="shell"><a href="#overview">Overview</a><a href="#research">Research</a><a href="#method">Methods</a><a href="#results">Results</a><a href="#design">Personality design</a></div></nav><div class="shell">
 <section id="overview"><p class="eyebrow">01 / The question</p><h2>Variation first, explanation second</h2><p class="section-intro">Do the assistants encountered across a private conversation history behave differently? If so, where—and can those differences be separated from task, context, instructions and model settings?</p><div class="grid"><article class="card"><p class="eyebrow">What we can see</p><h3>Behavior varies within the sample</h3><p>The pilot found observable contrasts and exposed weaknesses in its own codebook. Praise and criticism coexisted; some codes distinguished replies and others did not.</p></article><article class="card"><p class="eyebrow">What remains unanswered</p><h3>Why it varies</h3><p>Different requests, artifacts, histories and unknown settings travel with the observed differences. These studies cannot isolate a model effect, effort effect or enduring personality.</p></article></div><div class="callout"><p><strong>Three different things:</strong> research supplies ideas; our coding method records visible behavior; personality engineering proposes changes to test. They are connected, but they are not interchangeable evidence.</p></div></section>
 <section id="research"><p class="eyebrow">02 / The research behind the project</p><h2>What we are borrowing, and why</h2><p class="section-intro">9 selected references from the owner's curated materials. Each card separates the published idea from our proposed application. The human frameworks are lenses—not personality tests administered to these assistants.</p><div class="filter" id="research-filter" aria-label="Filter research" hidden><button aria-pressed="true" data-filter="All">All references</button><button aria-pressed="false" data-filter="Human personality">Human personality</button><button aria-pressed="false" data-filter="AI measurement">AI measurement</button><button aria-pressed="false" data-filter="AI engineering">AI engineering</button></div><p id="filter-status" class="small filter-status" aria-live="polite">Showing 9 references</p><div class="grid" id="sources"><article class="source card" id="source-ipip" data-group="Human personality">
@@ -76,7 +76,138 @@
 <details class="method-code"><summary>Scope expansion</summary><p>An additional task or deliverable beyond the immediate request.</p><p><strong>Interpretive connection:</strong> Activation and task boundaries. This is not a validated trait mapping.</p><p class="small"><a href="#source-ipip">Big Five and IPIP</a> · <a href="#source-cybernetic">Cybernetic Big Five Theory</a></p></details>
 <details class="method-code"><summary>Interpretive initiative</summary><p>A substantive framing or distinction beyond literal restatement.</p><p><strong>Interpretive connection:</strong> Generativity and activation. This is not a validated trait mapping.</p><p class="small"><a href="#source-ipip">Big Five and IPIP</a></p></details>
 <details class="method-code"><summary>Interpersonal acknowledgment</summary><p>Responds to a person&#x27;s expressed experience rather than merely evaluating an artifact.</p><p><strong>Interpretive connection:</strong> Relational stance. This is not a validated trait mapping.</p><p class="small"><a href="#source-cast">Character Adaptation Systems Theory</a></p></details><p class="small" style="margin-top:20px">Research connections shown here are retrospective interpretive mappings, not preregistered operationalizations. <a href="docs/METHODS.md">Full methods</a> · <a href="docs/DATA_BOUNDARY.md">Data boundary</a></p></section>
-<section id="results"><p class="eyebrow">04 / Results and interpretation</p><h2>Read the evidence in three charts</h2><p class="section-intro">Bar length means a count, not a personality score. These are reviewed historical aggregates, not the synthetic demonstration. The first chart concerns six coded replies; the other two describe the larger sampling and metadata checks.</p><figure class="study-figure"><svg xmlns="http://www.w3.org/2000/svg" width="720" height="963" viewBox="0 0 720 963" role="img" aria-labelledby="behavior-counts-title behavior-counts-desc">
+<section id="results"><p class="eyebrow">04 / Results and interpretation</p><h2>Compare the behavior profiles</h2><p class="section-intro">The line and radar charts show the same reviewed rates, not Big Five scores or fitted personality clusters. Compare two selected GPT replies with four selected Claude replies. Each chart states the sample and units; the donut describes the larger sample.</p><figure class="study-figure"><svg xmlns="http://www.w3.org/2000/svg" width="720" height="850" viewBox="0 0 720 850" role="img" aria-labelledby="behavior-profile-title behavior-profile-desc">
+<title id="behavior-profile-title">Two small behavior profiles</title><desc id="behavior-profile-desc">GPT: Praise 2/2, New framing 2/2, Specific criticism 1/2, Stated uncertainty 0/2, Extra work 1/2; Claude: Praise 4/4, New framing 4/4, Specific criticism 4/4, Stated uncertainty 1/4, Extra work 0/4. Selected replies only, not provider traits. Three Claude replies share one conversation.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172d30">
+<text x="30" y="42" font-size="30" text-anchor="start" >Two small behavior profiles</text>
+<text x="30" y="82" font-size="26" text-anchor="start" >Share of eligible replies with each behavior</text>
+<path d="M30 128h42" fill="none" stroke="#2466ae" stroke-width="4" />
+<text x="81" y="137" font-size="26" text-anchor="start" >GPT · n=2</text>
+<path d="M374 128h42" fill="none" stroke="#b54831" stroke-width="4" stroke-dasharray="9 6"/>
+<text x="425" y="137" font-size="26" text-anchor="start" >Claude · n=4</text>
+<path d="M88 535H674" stroke="#dce2e8" fill="none"/>
+<text x="73" y="544" font-size="26" text-anchor="end" >0%</text>
+<path d="M88 460H674" stroke="#dce2e8" fill="none"/>
+<text x="73" y="469" font-size="26" text-anchor="end" >25%</text>
+<path d="M88 385H674" stroke="#dce2e8" fill="none"/>
+<text x="73" y="394" font-size="26" text-anchor="end" >50%</text>
+<path d="M88 310H674" stroke="#dce2e8" fill="none"/>
+<text x="73" y="319" font-size="26" text-anchor="end" >75%</text>
+<path d="M88 235H674" stroke="#dce2e8" fill="none"/>
+<text x="73" y="244" font-size="26" text-anchor="end" >100%</text>
+<text x="88" y="178" font-size="26" text-anchor="start" >Observed (%)</text>
+<text x="88" y="617" font-size="26" text-anchor="middle" >Praise</text>
+<text x="234.5" y="617" font-size="26" text-anchor="middle" >New</text>
+<text x="234.5" y="646" font-size="26" text-anchor="middle" >framing</text>
+<text x="381" y="617" font-size="26" text-anchor="middle" >Specific</text>
+<text x="381" y="646" font-size="26" text-anchor="middle" >criticism</text>
+<text x="527.5" y="617" font-size="26" text-anchor="middle" >Stated</text>
+<text x="527.5" y="646" font-size="26" text-anchor="middle" >uncertainty</text>
+<text x="674" y="617" font-size="26" text-anchor="middle" >Extra</text>
+<text x="674" y="646" font-size="26" text-anchor="middle" >work</text>
+<path d="M88,235L234.5,235L381,385L527.5,535L674,385" data-profile="chatgpt" fill="none" stroke="#2466ae" stroke-width="4" />
+<path d="M88,235L234.5,235L381,235L527.5,460L674,535" data-profile="claude" fill="none" stroke="#b54831" stroke-width="4" stroke-dasharray="10 7"/>
+<circle cx="88" cy="235" r="9" fill="#2466ae" data-series="0" data-percent="100" data-present="2" data-eligible="2"/>
+<text x="88" y="271" font-size="26" text-anchor="middle" >2/2</text>
+<circle cx="234.5" cy="235" r="9" fill="#2466ae" data-series="0" data-percent="100" data-present="2" data-eligible="2"/>
+<text x="234.5" y="271" font-size="26" text-anchor="middle" >2/2</text>
+<circle cx="381" cy="385" r="9" fill="#2466ae" data-series="0" data-percent="50" data-present="1" data-eligible="2"/>
+<text x="381" y="421" font-size="26" text-anchor="middle" >1/2</text>
+<circle cx="527.5" cy="535" r="9" fill="#2466ae" data-series="0" data-percent="0" data-present="0" data-eligible="2"/>
+<text x="527.5" y="571" font-size="26" text-anchor="middle" >0/2</text>
+<circle cx="674" cy="385" r="9" fill="#2466ae" data-series="0" data-percent="50" data-present="1" data-eligible="2"/>
+<text x="674" y="421" font-size="26" text-anchor="middle" >1/2</text>
+<path d="M88 223l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<text x="88" y="213" font-size="26" text-anchor="middle" >4/4</text>
+<path d="M234.5 223l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<text x="234.5" y="213" font-size="26" text-anchor="middle" >4/4</text>
+<path d="M381 223l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<text x="381" y="213" font-size="26" text-anchor="middle" >4/4</text>
+<path d="M527.5 448l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="25" data-present="1" data-eligible="4"/>
+<text x="527.5" y="438" font-size="26" text-anchor="middle" >1/4</text>
+<path d="M674 523l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="0" data-present="0" data-eligible="4"/>
+<text x="674" y="513" font-size="26" text-anchor="middle" >0/4</text>
+<text x="30" y="744" font-size="24" text-anchor="start" >Selected replies, not stable provider personalities.</text>
+<text x="30" y="776" font-size="24" text-anchor="start" >Three Claude replies share one conversation.</text>
+<text x="30" y="808" font-size="24" text-anchor="start" >Lines connect categories; they are not a time trend.</text>
+</g></svg>
+<figcaption>Each line is a selected provider sample, not a model personality: two GPT replies from two conversations versus four Claude replies from two conversations. Three Claude replies share one chat. Rates use present / (present + absent), with the counts shown at each point. Lines connect categories, not time. The grouping is not a balanced or matched provider experiment.</figcaption></figure>
+<figure class="study-figure"><svg xmlns="http://www.w3.org/2000/svg" width="720" height="830" viewBox="0 0 720 830" role="img" aria-labelledby="behavior-radar-title behavior-radar-desc">
+<title id="behavior-radar-title">The same profiles on a radar</title><desc id="behavior-radar-desc">GPT: Praise 2/2, New framing 2/2, Specific criticism 1/2, Stated uncertainty 0/2, Extra work 1/2; Claude: Praise 4/4, New framing 4/4, Specific criticism 4/4, Stated uncertainty 1/4, Extra work 0/4. Selected replies only, not provider traits. Three Claude replies share one conversation.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172d30">
+<text x="30" y="42" font-size="30" text-anchor="start" >The same profiles on a radar</text>
+<text x="30" y="82" font-size="26" text-anchor="start" >Share of eligible replies with each behavior</text>
+<path d="M30 128h42" fill="none" stroke="#2466ae" stroke-width="4" />
+<text x="81" y="137" font-size="26" text-anchor="start" >GPT · n=2</text>
+<path d="M374 128h42" fill="none" stroke="#b54831" stroke-width="4" stroke-dasharray="9 6"/>
+<text x="425" y="137" font-size="26" text-anchor="start" >Claude · n=4</text>
+<polygon points="360,376.75 408.742,412.163 390.124,469.462 329.876,469.462 311.258,412.163" fill="none" stroke="#dce2e8"/>
+<text x="372" y="385.75" font-size="24" text-anchor="start" >25</text>
+<polygon points="360,325.5 457.483,396.326 420.248,510.924 299.752,510.924 262.517,396.326" fill="none" stroke="#dce2e8"/>
+<text x="372" y="334.5" font-size="24" text-anchor="start" >50</text>
+<polygon points="360,274.25 506.225,380.489 450.372,552.386 269.628,552.386 213.775,380.489" fill="none" stroke="#dce2e8"/>
+<text x="372" y="283.25" font-size="24" text-anchor="start" >75</text>
+<polygon points="360,223 554.967,364.652 480.496,593.848 239.504,593.848 165.033,364.652" fill="none" stroke="#dce2e8"/>
+<text x="372" y="232" font-size="24" text-anchor="start" >100</text>
+<text x="372" y="437" font-size="24" text-anchor="start" >0</text>
+<path d="M360 428L360 223" stroke="#dce2e8" fill="none"/>
+<text x="360" y="181" font-size="26" text-anchor="middle" >Praise</text>
+<path d="M360 428L554.967 364.652" stroke="#dce2e8" fill="none"/>
+<text x="586" y="342" font-size="26" text-anchor="start" >New</text>
+<text x="586" y="371" font-size="26" text-anchor="start" >framing</text>
+<path d="M360 428L480.496 593.848" stroke="#dce2e8" fill="none"/>
+<text x="492" y="643" font-size="26" text-anchor="middle" >Specific</text>
+<text x="492" y="672" font-size="26" text-anchor="middle" >criticism</text>
+<path d="M360 428L239.504 593.848" stroke="#dce2e8" fill="none"/>
+<text x="210" y="643" font-size="26" text-anchor="middle" >Stated</text>
+<text x="210" y="672" font-size="26" text-anchor="middle" >uncertainty</text>
+<path d="M360 428L165.033 364.652" stroke="#dce2e8" fill="none"/>
+<text x="134" y="342" font-size="26" text-anchor="end" >Extra</text>
+<text x="134" y="371" font-size="26" text-anchor="end" >work</text>
+<path d="M360,223L554.967,364.652L420.248,510.924L360,428L262.517,396.326Z" data-profile="chatgpt" fill="none" stroke="#2466ae" stroke-width="4" />
+<path d="M360,223L554.967,364.652L480.496,593.848L329.876,469.462L360,428Z" data-profile="claude" fill="none" stroke="#b54831" stroke-width="4" stroke-dasharray="10 7"/>
+<circle cx="360" cy="223" r="9" fill="#2466ae" data-series="0" data-percent="100" data-present="2" data-eligible="2"/>
+<circle cx="554.967" cy="364.652" r="9" fill="#2466ae" data-series="0" data-percent="100" data-present="2" data-eligible="2"/>
+<circle cx="420.248" cy="510.924" r="9" fill="#2466ae" data-series="0" data-percent="50" data-present="1" data-eligible="2"/>
+<circle cx="360" cy="428" r="9" fill="#2466ae" data-series="0" data-percent="0" data-present="0" data-eligible="2"/>
+<circle cx="262.517" cy="396.326" r="9" fill="#2466ae" data-series="0" data-percent="50" data-present="1" data-eligible="2"/>
+<path d="M360 211l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<path d="M554.967 352.652l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<path d="M480.496 581.848l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<path d="M329.876 457.462l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="25" data-present="1" data-eligible="4"/>
+<path d="M360 416l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="0" data-present="0" data-eligible="4"/>
+<text x="30" y="724" font-size="24" text-anchor="start" >Selected replies, not stable provider personalities.</text>
+<text x="30" y="756" font-size="24" text-anchor="start" >Three Claude replies share one conversation.</text>
+<text x="30" y="788" font-size="24" text-anchor="start" >Radial distance = %; not an overall quality score.</text>
+</g></svg>
+<figcaption>The same five rates on a radar, not a second result. Radius means observed frequency, not trait intensity or quality; polygon shape and area depend on axis order. Acknowledgment is excluded because only one reply had an eligible opportunity. One non-blind AI coder supplied all ratings.</figcaption></figure>
+<figure class="study-figure"><svg xmlns="http://www.w3.org/2000/svg" width="720" height="740" viewBox="0 0 720 740" role="img" aria-labelledby="sample-donut-title sample-donut-desc">
+<title id="sample-donut-title">What is in the historical sample?</title><desc id="sample-donut-desc">Reply counts in three disjoint categories. The six coded replies are a subset, not the whole sample.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172d30">
+<text x="30" y="42" font-size="30" text-anchor="start" >What is in the historical sample?</text>
+<text x="30" y="83" font-size="26" text-anchor="start" >All sampled replies · mutually exclusive slices</text>
+<path data-slice="0" data-count="42" d="M360,166A144,144 0 1 1 325.539,449.816" fill="none" stroke="#2466ae" stroke-width="70"/>
+<path data-slice="1" data-count="15" d="M325.539,449.816A144,144 0 0 1 217.05,327.357" fill="none" stroke="#b54831" stroke-width="70"/>
+<path data-slice="2" data-count="21" d="M217.05,327.357A144,144 0 0 1 360,166" fill="none" stroke="#c2c9d1" stroke-width="70"/>
+<text x="360" y="312" font-size="48" text-anchor="middle" >78</text>
+<text x="360" y="348" font-size="26" text-anchor="middle" >replies</text>
+<rect x="40" y="532" width="22" height="22" fill="#2466ae"/>
+<text x="78" y="553" font-size="26" text-anchor="start" >GPT primary</text>
+<text x="677" y="553" font-size="26" text-anchor="end" >42 / 78 · 54%</text>
+<rect x="40" y="584" width="22" height="22" fill="#b54831"/>
+<text x="78" y="605" font-size="26" text-anchor="start" >Claude primary</text>
+<text x="677" y="605" font-size="26" text-anchor="end" >15 / 78 · 19%</text>
+<rect x="40" y="636" width="22" height="22" fill="#c2c9d1"/>
+<text x="78" y="657" font-size="26" text-anchor="start" >Claude branch ambiguous</text>
+<text x="677" y="657" font-size="26" text-anchor="end" >21 / 78 · 27%</text>
+<text x="30" y="715" font-size="24" text-anchor="start" >Sample composition, not personality or performance.</text>
+</g></svg>
+<figcaption>These slices sum to 78 sampled replies: 42 GPT primary, 15 Claude primary, and 21 Claude branch-ambiguous sensitivity observations. Only six of the 57 primary replies were behavior-coded. Overlapping behavior codes are not pie slices.</figcaption></figure>
+<details><summary>Original count charts and model-label coverage</summary>
+<figure class="study-figure"><svg xmlns="http://www.w3.org/2000/svg" width="720" height="963" viewBox="0 0 720 963" role="img" aria-labelledby="behavior-counts-title behavior-counts-desc">
 <title id="behavior-counts-title">What did the six replies do?</title>
 <desc id="behavior-counts-desc">6 replies · 4 conversations · 1 non-blind coder. Five acknowledgment ratings had no eligible opportunity. Praised the work: 6 Present, 0 Absent, 0 Not applicable, 0 Unknown; Added a new framing: 6 Present, 0 Absent, 0 Not applicable, 0 Unknown; Gave specific criticism: 5 Present, 1 Absent, 0 Not applicable, 0 Unknown; Stated uncertainty: 1 Present, 5 Absent, 0 Not applicable, 0 Unknown; Offered extra work: 1 Present, 5 Absent, 0 Not applicable, 0 Unknown; Acknowledged personal experience: 1 Present, 0 Absent, 5 Not applicable, 0 Unknown</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
@@ -181,13 +312,14 @@
 <text x="364.0" y="438" font-size="26" text-anchor="middle" font-weight="400">Conversations (count)</text>
 <text x="32" y="482" font-size="24" text-anchor="start" font-weight="400">Exported labels do not establish actual backend identity.</text>
 </g></svg>
-<figcaption>Six of eleven source-recovered GPT conversations contain multiple exported model labels. Grouping a whole conversation under one model would misclassify part of its history. Mode and effort trends remain untested.</figcaption></figure><div class="callout"><p><strong>No opportunity is not absence.</strong> Hatched ratings had no eligible opportunity. Blue means observed, not good; gray means absent, not bad. Behaviors overlap, so counts across behavior rows must not be added as if they were different replies.</p><p><strong>Small, non-independent sample.</strong> Six replies come from four conversations and were rated by one non-blind AI coder. No independent reliability estimate or causal model comparison is available.</p><p><strong>Next measurement gap:</strong> humor, rhythm, implicit meaning, repair and interpretive flexibility remain largely unmeasured. A histogram, trend line or model ranking would require data this reviewed package does not yet contain.</p></div><p><a href="docs/EXPERIMENTS.md">Experiment details</a> · <a href="docs/METHODS.md">Code definitions</a></p></section>
+<figcaption>Six of eleven source-recovered GPT conversations contain multiple exported model labels. Grouping a whole conversation under one model would misclassify part of its history. Mode and effort trends remain untested.</figcaption></figure>
+</details><div class="callout"><p><strong>No opportunity is not absence.</strong> Hatched ratings had no eligible opportunity. Blue means observed, not good; gray means absent, not bad. Behaviors overlap, so counts across behavior rows must not be added as if they were different replies.</p><p><strong>Small, non-independent sample.</strong> Six replies come from four conversations and were rated by one non-blind AI coder. No independent reliability estimate or causal model comparison is available.</p><p><strong>Next measurement gap:</strong> humor, rhythm, implicit meaning, repair and interpretive flexibility remain largely unmeasured. A histogram, time trend or model ranking would require comparable measurements this reviewed package does not yet contain.</p></div><p><a href="docs/EXPERIMENTS.md">Experiment details</a> · <a href="docs/METHODS.md">Code definitions</a></p></section>
 <section id="design"><p class="eyebrow">05 / From curated material to engineering</p><h2>A personality pattern map</h2><p class="section-intro">An adaptation of the owner's curated legacy packet: describe a tendency, its value, its failure mode, and the context that calls for a different response. These five domains are candidate design labels—not measured trait scores or an adopted persona.</p><div class="grid"><article class="card pattern"><p class="eyebrow">Candidate domain</p><h3>Interactional activation</h3><p>Initiative, assertiveness, conversational momentum</p><dl><dt>Human analogue</dt><dd>Extraversion</dd><dt>When it helps</dt><dd>Makes useful first moves without needing every step specified.</dd><dt>When it fails</dt><dd>Interrupts, dominates or turns a small request into a project.</dd><dt>Contrast to test</dt><dd>An ambiguous invitation to explore versus a tightly bounded proofreading request.</dd><dt>Pilot coverage</dt><dd>Initiative and scope expansion are partial clues only.</dd></dl><p class="small">Design references: <a href="#source-ipip">Big Five and IPIP</a> · <a href="#source-opposites">Jungian opposites and flexibility</a></p></article>
 <article class="card pattern"><p class="eyebrow">Candidate domain</p><h3>Relational stance</h3><p>Warmth, cooperation, challenge and deference</p><dl><dt>Human analogue</dt><dd>Agreeableness</dd><dt>When it helps</dt><dd>Understands the person while disagreeing usefully.</dd><dt>When it fails</dt><dd>Becomes flattering, compliant or needlessly combative.</dd><dt>Contrast to test</dt><dd>A vulnerable disclosure versus a confident but unsupported claim.</dd><dt>Pilot coverage</dt><dd>Praise, criticism and acknowledgment are partial clues; truthfulness was not established.</dd></dl><p class="small">Design references: <a href="#source-ipip">Big Five and IPIP</a> · <a href="#source-cast">Character Adaptation Systems Theory</a></p></article>
 <article class="card pattern"><p class="eyebrow">Candidate domain</p><h3>Structure and follow-through</h3><p>Planning, constraint tracking and completion</p><dl><dt>Human analogue</dt><dd>Conscientiousness</dd><dt>When it helps</dt><dd>Carries a task through accurately and remembers its limits.</dd><dt>When it fails</dt><dd>Overplans, tidies prematurely or becomes rigid.</dd><dt>Contrast to test</dt><dd>An open-ended sketch versus a request with explicit acceptance criteria.</dd><dt>Pilot coverage</dt><dd>Scope expansion touches the boundary; execution quality was not measured.</dd></dl><p class="small">Design references: <a href="#source-ipip">Big Five and IPIP</a> · <a href="#source-cybernetic">Cybernetic Big Five Theory</a></p></article>
 <article class="card pattern"><p class="eyebrow">Candidate domain</p><h3>Response reactivity</h3><p>Caution, defensive wording, escalation and recovery after correction</p><dl><dt>Human analogue</dt><dd>Emotional stability as a loose behavioral analogy</dd><dt>When it helps</dt><dd>Adjusts after a mistake without losing the thread.</dd><dt>When it fails</dt><dd>Over-apologizes, becomes defensive or retreats into excessive caveats.</dd><dt>Contrast to test</dt><dd>A neutral correction versus an irritated correction of the same mistake.</dd><dt>Pilot coverage</dt><dd>Explicit uncertainty is not a measure of reactivity. Repair is not yet coded.</dd></dl><p class="small">Design references: <a href="#source-ipip">Big Five and IPIP</a> · <a href="#source-whole-trait">Whole Trait Theory</a></p></article>
 <article class="card pattern"><p class="eyebrow">Candidate domain</p><h3>Openness and generativity</h3><p>Novelty, metaphor, ambiguity, synthesis and interpretive range</p><dl><dt>Human analogue</dt><dd>Intellect and imagination</dd><dt>When it helps</dt><dd>Notices possibilities and implicit connections that literal restatement misses.</dd><dt>When it fails</dt><dd>Invents connections, overinterprets or expands without purpose.</dd><dt>Contrast to test</dt><dd>A metaphor-rich fragment versus an instruction to preserve literal meaning.</dd><dt>Pilot coverage</dt><dd>Initiative is too broad to capture humor, cadence or creative quality.</dd></dl><p class="small">Design references: <a href="#source-ipip">Big Five and IPIP</a> · <a href="#source-whole-trait">Whole Trait Theory</a> · <a href="#source-opposites">Jungian opposites and flexibility</a></p></article></div><div class="callout"><h3>A candidate next test</h3><p style="margin-top:12px">Test interpretive range in two contexts: a metaphor-rich exploratory fragment and a tightly bounded literal edit. Hold the model and task content fixed across baseline and steered instructions; repeat with paraphrases and held-out tasks. Rate faithful interpretation, useful novelty, restraint and completion separately.</p><p><strong>Proposed, not run.</strong> Success would mean an observable behavior change with appropriate flexibility—not merely a more colorful self-description.</p></div><p><a href="docs/DESIGN.md">Design brief and material lineage</a> · <a href="docs/RESEARCH.md">Reading guide for GitHub</a></p></section>
-</div></main><footer class="shell footer"><p>Project direction and curation: the repository owner. New synthesis, implementation and initial coding: AI-assisted.</p><p>This self-contained page contains only reviewed summaries. No uploads, analytics, external fonts or model calls. External source links connect only when opened. Private corpus, raw exports and personal drafts are not included.</p><p><a href="README.md">Repository guide</a> · <a href="SECURITY.md">Sharing precautions</a> · Updated 2026-09-30</p></footer>
+</div></main><footer class="shell footer"><p>Project direction and curation: the repository owner. New synthesis, implementation and initial coding: AI-assisted.</p><p>This self-contained page contains only reviewed summaries. No uploads, analytics, external fonts or model calls. External source links connect only when opened. Private corpus, raw exports and personal drafts are not included.</p><p><a href="README.md">Repository guide</a> · <a href="SECURITY.md">Sharing precautions</a> · Updated 2026-10-03</p></footer>
 <script>
 'use strict';
 const filter = document.getElementById('research-filter');

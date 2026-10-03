@@ -49,6 +49,16 @@ Match requests before comparing responses. Record task, explicit critical role, 
 
 ## Reproducibility boundary
 
+### Reading the profile and radar charts
+
+The October 3 presentation groups the existing six Experiment 2 ratings by provider: two GPT replies from two conversations and four Claude replies from two conversations. Three of the Claude replies share one conversation. This is not a balanced or matched provider experiment; task, date, instructions, context and model identity remain confounded. No new replies were selected or rated for these charts.
+
+Each dimension reports `present / (present + absent)` as a percentage, alongside the underlying counts. The five displayed dimensions have an eligible rating for every selected reply. Interpersonal acknowledgment is omitted from the comparison because only one reply had an eligible opportunity; no opportunity is never recoded as zero. The released provider aggregates reconstruct all six original code totals, including NA.
+
+Profile lines connect categorical dimensions, not time. The radar displays exactly the same rates; its shape depends on axis order and its area is not an overall score. A 100% point means every eligible reply in this tiny group was coded present, not maximum trait strength. There are no Big Five scores, fitted clusters, independent ratings, uncertainty intervals or causal provider effects in these plots. Reply percentages weight replies equally, not conversations.
+
+The sample-composition donut uses three mutually exclusive categories totaling 78 replies. Behavior codes overlap and must not be presented as slices of one whole.
+
 The synthetic pipeline and tests are reproducible from this repository. Historical findings require protected source data and private adapters not included here. Aggregate reports are not independently auditable historical replications. Repeated runs by the same analyst do not establish inter-rater reliability.
 
 Next steps are independent coding calibration and better matched opportunities before stronger model comparisons. A later controlled experiment could hold the task and model fixed while varying one behavioral instruction; no such intervention has yet been run here.

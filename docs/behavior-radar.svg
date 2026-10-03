@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="830" viewBox="0 0 720 830" role="img" aria-labelledby="behavior-radar-title behavior-radar-desc">
+<title id="behavior-radar-title">The same profiles on a radar</title><desc id="behavior-radar-desc">GPT: Praise 2/2, New framing 2/2, Specific criticism 1/2, Stated uncertainty 0/2, Extra work 1/2; Claude: Praise 4/4, New framing 4/4, Specific criticism 4/4, Stated uncertainty 1/4, Extra work 0/4. Selected replies only, not provider traits. Three Claude replies share one conversation.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172d30">
+<text x="30" y="42" font-size="30" text-anchor="start" >The same profiles on a radar</text>
+<text x="30" y="82" font-size="26" text-anchor="start" >Share of eligible replies with each behavior</text>
+<path d="M30 128h42" fill="none" stroke="#2466ae" stroke-width="4" />
+<text x="81" y="137" font-size="26" text-anchor="start" >GPT · n=2</text>
+<path d="M374 128h42" fill="none" stroke="#b54831" stroke-width="4" stroke-dasharray="9 6"/>
+<text x="425" y="137" font-size="26" text-anchor="start" >Claude · n=4</text>
+<polygon points="360,376.75 408.742,412.163 390.124,469.462 329.876,469.462 311.258,412.163" fill="none" stroke="#dce2e8"/>
+<text x="372" y="385.75" font-size="24" text-anchor="start" >25</text>
+<polygon points="360,325.5 457.483,396.326 420.248,510.924 299.752,510.924 262.517,396.326" fill="none" stroke="#dce2e8"/>
+<text x="372" y="334.5" font-size="24" text-anchor="start" >50</text>
+<polygon points="360,274.25 506.225,380.489 450.372,552.386 269.628,552.386 213.775,380.489" fill="none" stroke="#dce2e8"/>
+<text x="372" y="283.25" font-size="24" text-anchor="start" >75</text>
+<polygon points="360,223 554.967,364.652 480.496,593.848 239.504,593.848 165.033,364.652" fill="none" stroke="#dce2e8"/>
+<text x="372" y="232" font-size="24" text-anchor="start" >100</text>
+<text x="372" y="437" font-size="24" text-anchor="start" >0</text>
+<path d="M360 428L360 223" stroke="#dce2e8" fill="none"/>
+<text x="360" y="181" font-size="26" text-anchor="middle" >Praise</text>
+<path d="M360 428L554.967 364.652" stroke="#dce2e8" fill="none"/>
+<text x="586" y="342" font-size="26" text-anchor="start" >New</text>
+<text x="586" y="371" font-size="26" text-anchor="start" >framing</text>
+<path d="M360 428L480.496 593.848" stroke="#dce2e8" fill="none"/>
+<text x="492" y="643" font-size="26" text-anchor="middle" >Specific</text>
+<text x="492" y="672" font-size="26" text-anchor="middle" >criticism</text>
+<path d="M360 428L239.504 593.848" stroke="#dce2e8" fill="none"/>
+<text x="210" y="643" font-size="26" text-anchor="middle" >Stated</text>
+<text x="210" y="672" font-size="26" text-anchor="middle" >uncertainty</text>
+<path d="M360 428L165.033 364.652" stroke="#dce2e8" fill="none"/>
+<text x="134" y="342" font-size="26" text-anchor="end" >Extra</text>
+<text x="134" y="371" font-size="26" text-anchor="end" >work</text>
+<path d="M360,223L554.967,364.652L420.248,510.924L360,428L262.517,396.326Z" data-profile="chatgpt" fill="none" stroke="#2466ae" stroke-width="4" />
+<path d="M360,223L554.967,364.652L480.496,593.848L329.876,469.462L360,428Z" data-profile="claude" fill="none" stroke="#b54831" stroke-width="4" stroke-dasharray="10 7"/>
+<circle cx="360" cy="223" r="9" fill="#2466ae" data-series="0" data-percent="100" data-present="2" data-eligible="2"/>
+<circle cx="554.967" cy="364.652" r="9" fill="#2466ae" data-series="0" data-percent="100" data-present="2" data-eligible="2"/>
+<circle cx="420.248" cy="510.924" r="9" fill="#2466ae" data-series="0" data-percent="50" data-present="1" data-eligible="2"/>
+<circle cx="360" cy="428" r="9" fill="#2466ae" data-series="0" data-percent="0" data-present="0" data-eligible="2"/>
+<circle cx="262.517" cy="396.326" r="9" fill="#2466ae" data-series="0" data-percent="50" data-present="1" data-eligible="2"/>
+<path d="M360 211l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<path d="M554.967 352.652l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<path d="M480.496 581.848l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="100" data-present="4" data-eligible="4"/>
+<path d="M329.876 457.462l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="25" data-present="1" data-eligible="4"/>
+<path d="M360 416l12 12l-12 12l-12-12Z" fill="#fff" stroke="#b54831" stroke-width="3" data-series="1" data-percent="0" data-present="0" data-eligible="4"/>
+<text x="30" y="724" font-size="24" text-anchor="start" >Selected replies, not stable provider personalities.</text>
+<text x="30" y="756" font-size="24" text-anchor="start" >Three Claude replies share one conversation.</text>
+<text x="30" y="788" font-size="24" text-anchor="start" >Radial distance = %; not an overall quality score.</text>
+</g></svg>

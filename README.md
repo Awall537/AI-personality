@@ -10,25 +10,29 @@ This repository contains a curated research guide, personality design material, 
 
 **The charts now display directly below—no download needed.** They use the reviewed historical aggregates, not the synthetic demo. Each chart answers a different question; none is a model ranking or a validated personality profile.
 
-### What behavior showed up
+### Compare the behavior profiles
 
-![Behavior counts for six replies: praise 6, new framing 6, criticism 5, uncertainty 1, extra-work offer 1; acknowledgment 1 with five not-applicable ratings.](docs/behavior-counts.svg)
+![Two selected reply profiles: GPT has two replies, Claude four; exact counts accompany observed percentages.](docs/behavior-profile.svg)
 
-**Read it this way:** praise and criticism coexisted in five replies. New framing appeared in all six, so this broad code did not distinguish them. Acknowledgment had only one eligible opportunity; the hatched five are not five cold responses. One non-blind coder rated these six replies from four conversations.
+**Read it this way:** both samples show praise and new framing throughout. Specific criticism appears in 1/2 GPT replies and 4/4 Claude replies; explicit uncertainty in 0/2 and 1/4; extra-work offers in 1/2 and 0/4. These are observed rates, not trait intensity, model rankings or causal provider effects. Lines connect categories, not time.
+
+The groups are **two GPT replies from two chats and four Claude replies from two chats**. Three Claude replies share one chat. The six replies had one non-blind coder; grouping them by provider does not create a matched provider experiment. Acknowledgment is excluded because only one reply had an eligible opportunity.
+
+### The same data on a radar
+
+![The same five provider-sample rates on a radar chart, with percentage rings and distinct solid-circle and dashed-diamond series.](docs/behavior-radar.svg)
+
+**Read it this way:** outward means more frequent in the selected replies, not better or more intelligent. This is another view of the same data. Axis order changes the shape; polygon area is not an overall personality score. No Big Five scores or personality clusters were measured.
 
 ### What the sample contains
 
-![Sample composition: 42 GPT primary replies; 15 Claude primary and 21 Claude branch-ambiguous replies.](docs/sample-composition.svg)
+![Donut: 42 GPT primary replies, 15 Claude primary replies and 21 Claude branch-ambiguous replies total 78.](docs/sample-donut.svg)
 
-**Read it this way:** the primary pool has 57 replies, but only six received the closer Experiment 2 coding above. The other 21 sampled replies are retained for branch-sensitivity checks. This compares sample coverage, not provider quality.
+**Read it this way:** the slices are mutually exclusive and sum to 78. Only six of the 57 primary replies received close behavior coding. Behavior codes overlap, so they are not appropriate pie slices.
 
-### Why model comparisons need care
+[Original six-code count chart](docs/behavior-counts.svg) · [Primary and ambiguous sample bars](docs/sample-composition.svg) · [Model-label coverage](docs/model-labels.svg)
 
-![Of eleven source-recovered GPT conversations, six contain multiple exported model labels and five have no mixed labels observed.](docs/model-labels.svg)
-
-**Read it this way:** a conversation cannot safely stand in for one model. The chart describes exported labels, not verified backend identities. Mode and effort effects remain untested.
-
-These are **bar charts** because the available data are category counts. Histograms need individual numeric observations; timelines need comparable observations over time. The source-free package does not contain those measurements, so we do not invent them.
+Six of eleven source-recovered GPT conversations contain multiple exported model labels. A conversation is not necessarily one model, exported labels do not verify backend identity, and mode/effort effects remain untested.
 
 ### Research and methods
 
@@ -54,7 +58,7 @@ python3 release_check.py
 
 The example is invented. Its numbers demonstrate the code; they are not historical findings.
 
-Optional developer check with Node.js: `node tests/test_notebook.js` exercises filter and internal-link logic with isolated mock elements. It is not a rendered-browser test. All three static chart images were rendered and visually inspected at 720- and 360-pixel widths. This does not verify the full notebook or the hosted Page runtime; local-file browser preview was blocked in the authoring environment.
+Optional developer checks with Node.js: `node tests/test_notebook.js` exercises filter and internal-link logic; `node tests/test_page_charts.js` checks profile/radar toggling, marks, approximate bounds, and saved-state handling at three widths. These use isolated mock elements, not a browser. The profile, radar, and donut images were rendered and visually inspected at 720- and 360-pixel widths. This does not verify the full notebook or the hosted Page runtime; local-file browser preview was blocked in the authoring environment.
 
 The reading guide, viewer, SVG charts, and Page chart fragment are generated from `research/catalog.json`, `research/results.json`, `notebook.template.html`, and `charts.template.html`, using `build_notebook.py` and `build_charts.py`. After a reviewed edit, run `python3 build_notebook.py`, then the checks above. Do not edit generated `index.html`, `docs/RESEARCH.md`, `docs/*.svg`, or `docs/charts.html` directly. All chart values share one aggregate source; the builder does not access the private dataset.
 

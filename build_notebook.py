@@ -80,7 +80,13 @@ def build(catalog, results, template):
     for c in results['codes']:
         methods.append(f'''<details class="method-code"><summary>{e(c['name'])}</summary><p>{e(c['definition'])}</p><p><strong>Interpretive connection:</strong> {e(c['lens'])}. This is not a validated trait mapping.</p><p class="small">{source_links(c, lookup)}</p></details>''')
     chart_outputs = build_charts.build(results, (ROOT / 'charts.template.html').read_text())
-    chart_figures = []
+    profile_takeaways = [
+        ('behavior-profile', 'Each line is a selected provider sample, not a model personality: two GPT replies from two conversations versus four Claude replies from two conversations. Three Claude replies share one chat. Rates use present / (present + absent), with the counts shown at each point. Lines connect categories, not time. The grouping is not a balanced or matched provider experiment.'),
+        ('behavior-radar', 'The same five rates on a radar, not a second result. Radius means observed frequency, not trait intensity or quality; polygon shape and area depend on axis order. Acknowledgment is excluded because only one reply had an eligible opportunity. One non-blind AI coder supplied all ratings.'),
+        ('sample-donut', 'These slices sum to 78 sampled replies: 42 GPT primary, 15 Claude primary, and 21 Claude branch-ambiguous sensitivity observations. Only six of the 57 primary replies were behavior-coded. Overlapping behavior codes are not pie slices.')
+    ]
+    chart_figures = ['<figure class="study-figure">' + chart_outputs['docs/' + key + '.svg'] + '<figcaption>' + e(takeaway) + '</figcaption></figure>' for key,takeaway in profile_takeaways]
+    chart_figures.append('<details><summary>Original count charts and model-label coverage</summary>')
     takeaways = [
         'Praise and new framing appeared in all six replies; specific criticism appeared in five. These codes are not opposites or measures of correctness. The acknowledgment row had only one eligible opportunity, not five failures.',
         'The primary pool contains 42 GPT and 15 Claude replies. A further 21 Claude replies are branch-ambiguous sensitivity observations. Only six of the 57 primary replies received the closer Experiment 2 coding shown above.',
@@ -88,6 +94,7 @@ def build(catalog, results, template):
     ]
     for chart, takeaway in zip(build_charts.specifications(results), takeaways):
         chart_figures.append('<figure class="study-figure">' + chart_outputs['docs/' + chart['id'] + '.svg'] + '<figcaption>' + e(takeaway) + '</figcaption></figure>')
+    chart_figures.append('</details>')
     tokens = {'SOURCES':'\n'.join(cards), 'PATTERNS':'\n'.join(patterns), 'CHARTS':'\n'.join(chart_figures), 'CODES':'\n'.join(methods), 'UPDATED':e(results['updated']), 'SOURCE_COUNT':str(len(cards))}
     tokens.update({f'S_{k.upper()}':str(v) for k,v in results['sample'].items()})
     tokens.update({f'M_{k.upper()}':str(v) for k,v in results['matched'].items() if type(v) is int})

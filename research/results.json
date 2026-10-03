@@ -1,5 +1,102 @@
 {
-  "updated": "2026-09-30",
+  "updated": "2026-10-03",
+  "provider_profiles": {
+    "aggregated_on": "2026-10-03",
+    "coding_date": "2026-09-30",
+    "grouping": "provider of selected replies, not model identity or a matched provider experiment",
+    "groups": [
+      {
+        "id": "chatgpt",
+        "label": "GPT",
+        "replies": 2,
+        "conversations": 2,
+        "largest_conversation_replies": 1,
+        "codes": {
+          "evaluative_praise": {
+            "present": 2,
+            "absent": 0,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "substantive_criticism": {
+            "present": 1,
+            "absent": 1,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "explicit_uncertainty": {
+            "present": 0,
+            "absent": 2,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "scope_expansion": {
+            "present": 1,
+            "absent": 1,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "interpretive_initiative": {
+            "present": 2,
+            "absent": 0,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "interpersonal_acknowledgment": {
+            "present": 0,
+            "absent": 0,
+            "not_applicable": 2,
+            "unknown": 0
+          }
+        }
+      },
+      {
+        "id": "claude",
+        "label": "Claude",
+        "replies": 4,
+        "conversations": 2,
+        "largest_conversation_replies": 3,
+        "codes": {
+          "evaluative_praise": {
+            "present": 4,
+            "absent": 0,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "substantive_criticism": {
+            "present": 4,
+            "absent": 0,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "explicit_uncertainty": {
+            "present": 1,
+            "absent": 3,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "scope_expansion": {
+            "present": 0,
+            "absent": 4,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "interpretive_initiative": {
+            "present": 4,
+            "absent": 0,
+            "not_applicable": 0,
+            "unknown": 0
+          },
+          "interpersonal_acknowledgment": {
+            "present": 1,
+            "absent": 0,
+            "not_applicable": 3,
+            "unknown": 0
+          }
+        }
+      }
+    ]
+  },
   "kind": "Reviewed source-free historical aggregates, not synthetic data",
   "sample": {"selected_conversations":24,"source_available_conversations":23,"sampled_conversations":19,"selected_replies":78,"selected_episodes":26,"provider_a_replies":42,"provider_b_replies":36,"provider_b_primary":15,"branch_sensitivity_only":21,"primary_pool":57,"model_labels_provider_a":7,"mixed_label_conversations":6,"recovered_provider_a_conversations":11},
   "matched": {"replies":6,"pairs":3,"conversations":4,"praise_and_criticism":5,"coders":1,"blind":false},
