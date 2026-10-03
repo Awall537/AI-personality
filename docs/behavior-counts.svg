@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="963" viewBox="0 0 720 963" role="img" aria-labelledby="behavior-counts-title behavior-counts-desc">
+<title id="behavior-counts-title">What did the six replies do?</title>
+<desc id="behavior-counts-desc">6 replies · 4 conversations · 1 non-blind coder. Five acknowledgment ratings had no eligible opportunity. Praised the work: 6 Present, 0 Absent, 0 Not applicable, 0 Unknown; Added a new framing: 6 Present, 0 Absent, 0 Not applicable, 0 Unknown; Gave specific criticism: 5 Present, 1 Absent, 0 Not applicable, 0 Unknown; Stated uncertainty: 1 Present, 5 Absent, 0 Not applicable, 0 Unknown; Offered extra work: 1 Present, 5 Absent, 0 Not applicable, 0 Unknown; Acknowledged personal experience: 1 Present, 0 Absent, 5 Not applicable, 0 Unknown</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><pattern id="behavior-counts-hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f3e4c9"/><path d="M-2 2L2-2M0 8L8 0M6 10L10 6" stroke="#a56a1f" stroke-width="1"/></pattern></defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172d30">
+<text x="32" y="44" font-size="30" text-anchor="start" font-weight="500">What did the six replies do?</text>
+<text x="32" y="83" font-size="26" text-anchor="start" font-weight="400">6 replies · 4 conversations · 1 non-blind coder</text>
+<rect x="32" y="111" width="20" height="20" fill="#2563a6"/>
+<text x="60" y="130" font-size="26" text-anchor="start" font-weight="400">Present</text>
+<rect x="182" y="111" width="20" height="20" fill="#c7ced6"/>
+<text x="210" y="130" font-size="26" text-anchor="start" font-weight="400">Absent</text>
+<rect x="318" y="111" width="20" height="20" fill="url(#behavior-counts-hatch)"/>
+<text x="346" y="130" font-size="26" text-anchor="start" font-weight="400">Not applicable</text>
+<line x1="64" y1="167" x2="64" y2="821" stroke="#e1e5e9"/>
+<text x="64.0" y="857" font-size="26" text-anchor="middle" font-weight="400">0</text>
+<line x1="264" y1="167" x2="264" y2="821" stroke="#e1e5e9"/>
+<text x="264.0" y="857" font-size="26" text-anchor="middle" font-weight="400">2</text>
+<line x1="464" y1="167" x2="464" y2="821" stroke="#e1e5e9"/>
+<text x="464.0" y="857" font-size="26" text-anchor="middle" font-weight="400">4</text>
+<line x1="664" y1="167" x2="664" y2="821" stroke="#e1e5e9"/>
+<text x="664.0" y="857" font-size="26" text-anchor="middle" font-weight="400">6</text>
+<text x="32" y="185" font-size="26" text-anchor="start" font-weight="500">Praised the work</text>
+<text x="664" y="216" font-size="26" text-anchor="end" font-weight="400">6 present / 6 eligible</text>
+<rect data-row="evaluative_praise" data-series="0" data-count="6" x="64" y="230" width="600" height="28" fill="#2563a6"/>
+<text x="32" y="291" font-size="26" text-anchor="start" font-weight="500">Added a new framing</text>
+<text x="664" y="322" font-size="26" text-anchor="end" font-weight="400">6 present / 6 eligible</text>
+<rect data-row="interpretive_initiative" data-series="0" data-count="6" x="64" y="336" width="600" height="28" fill="#2563a6"/>
+<text x="32" y="397" font-size="26" text-anchor="start" font-weight="500">Gave specific criticism</text>
+<text x="664" y="428" font-size="26" text-anchor="end" font-weight="400">5 present / 6 eligible</text>
+<rect data-row="substantive_criticism" data-series="0" data-count="5" x="64" y="442" width="500" height="28" fill="#2563a6"/>
+<rect data-row="substantive_criticism" data-series="1" data-count="1" x="564" y="442" width="100" height="28" fill="#c7ced6"/>
+<text x="32" y="503" font-size="26" text-anchor="start" font-weight="500">Stated uncertainty</text>
+<text x="664" y="534" font-size="26" text-anchor="end" font-weight="400">1 present / 6 eligible</text>
+<rect data-row="explicit_uncertainty" data-series="0" data-count="1" x="64" y="548" width="100" height="28" fill="#2563a6"/>
+<rect data-row="explicit_uncertainty" data-series="1" data-count="5" x="164" y="548" width="500" height="28" fill="#c7ced6"/>
+<text x="32" y="609" font-size="26" text-anchor="start" font-weight="500">Offered extra work</text>
+<text x="664" y="640" font-size="26" text-anchor="end" font-weight="400">1 present / 6 eligible</text>
+<rect data-row="scope_expansion" data-series="0" data-count="1" x="64" y="654" width="100" height="28" fill="#2563a6"/>
+<rect data-row="scope_expansion" data-series="1" data-count="5" x="164" y="654" width="500" height="28" fill="#c7ced6"/>
+<text x="32" y="715" font-size="26" text-anchor="start" font-weight="500">Acknowledged personal experience</text>
+<text x="664" y="746" font-size="26" text-anchor="end" font-weight="400">1 present / 1 eligible</text>
+<rect data-row="interpersonal_acknowledgment" data-series="0" data-count="1" x="64" y="760" width="100" height="28" fill="#2563a6"/>
+<rect data-row="interpersonal_acknowledgment" data-series="2" data-count="5" x="164" y="760" width="500" height="28" fill="url(#behavior-counts-hatch)"/>
+<line x1="64" y1="821" x2="664" y2="821" stroke="#65717c"/>
+<text x="364.0" y="902" font-size="26" text-anchor="middle" font-weight="400">Replies (count)</text>
+<text x="32" y="946" font-size="24" text-anchor="start" font-weight="400">Five acknowledgment ratings had no eligible opportunity.</text>
+</g></svg>

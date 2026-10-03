@@ -8,12 +8,36 @@ This repository contains a curated research guide, personality design material, 
 
 ## Start with the research and results
 
+**The charts now display directly below—no download needed.** They use the reviewed historical aggregates, not the synthetic demo. Each chart answers a different question; none is a model ranking or a validated personality profile.
+
+### What behavior showed up
+
+![Behavior counts for six replies: praise 6, new framing 6, criticism 5, uncertainty 1, extra-work offer 1; acknowledgment 1 with five not-applicable ratings.](docs/behavior-counts.svg)
+
+**Read it this way:** praise and criticism coexisted in five replies. New framing appeared in all six, so this broad code did not distinguish them. Acknowledgment had only one eligible opportunity; the hatched five are not five cold responses. One non-blind coder rated these six replies from four conversations.
+
+### What the sample contains
+
+![Sample composition: 42 GPT primary replies; 15 Claude primary and 21 Claude branch-ambiguous replies.](docs/sample-composition.svg)
+
+**Read it this way:** the primary pool has 57 replies, but only six received the closer Experiment 2 coding above. The other 21 sampled replies are retained for branch-sensitivity checks. This compares sample coverage, not provider quality.
+
+### Why model comparisons need care
+
+![Of eleven source-recovered GPT conversations, six contain multiple exported model labels and five have no mixed labels observed.](docs/model-labels.svg)
+
+**Read it this way:** a conversation cannot safely stand in for one model. The chart describes exported labels, not verified backend identities. Mode and effort effects remain untested.
+
+These are **bar charts** because the available data are category counts. Histograms need individual numeric observations; timelines need comparable observations over time. The source-free package does not contain those measurements, so we do not invent them.
+
+### Research and methods
+
 - [Curated personality research](docs/RESEARCH.md): nine selected sources, what we borrow, how we propose to use it, and the limits. Big Five/IPIP, Whole Trait Theory, Cybernetic Big Five Theory, CAST, Jungian flexibility, and AI measurement/steering research.
 - [Personality design and material lineage](docs/DESIGN.md): what comes from the owner's curated material, the five-domain pattern map, and the uncovered character-engineering questions.
 - [Experiment results](docs/EXPERIMENTS.md): what the two pilots found and what remains unknown.
 - [Methods](docs/METHODS.md): the observable behavior codes actually used—not retroactive Big Five scores.
 
-For the visual version, download this repository with **Code → Download ZIP**, extract it, and open **index.html** in a browser. The page is self-contained and works offline, including research filters and explanatory charts. Keep the extracted folder together for links to the Markdown documentation. GitHub displays HTML source rather than running the viewer; no public hosting is enabled.
+For the full offline notebook, download this repository with **Code → Download ZIP**, extract it, and open **index.html** in a browser. It includes the same charts plus research filters and explanations. Keep the extracted folder together for links to the Markdown documentation. GitHub renders the SVG charts above, but displays HTML source rather than running the notebook; no public hosting is enabled.
 
 The notebook connects research → methods → findings → candidate personality designs. It contains reviewed source-free aggregates, not transcripts, row-level observations or an invented model leaderboard.
 
@@ -30,9 +54,9 @@ python3 release_check.py
 
 The example is invented. Its numbers demonstrate the code; they are not historical findings.
 
-Optional developer check with Node.js: `node tests/test_notebook.js` exercises filter and internal-link logic with isolated mock elements. It is not a rendered-browser test. Visual browser QA remains pending; the local-file preview was blocked in the authoring environment.
+Optional developer check with Node.js: `node tests/test_notebook.js` exercises filter and internal-link logic with isolated mock elements. It is not a rendered-browser test. All three static chart images were rendered and visually inspected at 720- and 360-pixel widths. This does not verify the full notebook or the hosted Page runtime; local-file browser preview was blocked in the authoring environment.
 
-The reading guide and viewer are generated from `research/catalog.json`, `research/results.json`, and `notebook.template.html`. After a reviewed edit to those files, run `python3 build_notebook.py`, then the checks above. Do not edit generated `index.html` or `docs/RESEARCH.md` directly. The historical aggregates were manually reviewed against protected local summaries; the builder does not access the private dataset.
+The reading guide, viewer, SVG charts, and Page chart fragment are generated from `research/catalog.json`, `research/results.json`, `notebook.template.html`, and `charts.template.html`, using `build_notebook.py` and `build_charts.py`. After a reviewed edit, run `python3 build_notebook.py`, then the checks above. Do not edit generated `index.html`, `docs/RESEARCH.md`, `docs/*.svg`, or `docs/charts.html` directly. All chart values share one aggregate source; the builder does not access the private dataset.
 
 ## What it does
 

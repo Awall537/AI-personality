@@ -6,10 +6,10 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
+import build_charts
 
 ROOT = Path(__file__).resolve().parent
 STATES = ('present', 'absent', 'not_applicable', 'unknown')
-LABELS = ('Present', 'Absent', 'No opportunity', 'Unknown')
 
 
 def validate(catalog, results):
@@ -76,22 +76,26 @@ def build(catalog, results, template):
         fields = [('human_analogue', 'Human analogue'), ('value', 'When it helps'), ('risk', 'When it fails'), ('contrast', 'Contrast to test'), ('coverage', 'Pilot coverage')]
         definitions = ''.join(f'<dt>{label}</dt><dd>{e(p[key])}</dd>' for key, label in fields)
         patterns.append(f'<article class="card pattern"><p class="eyebrow">Candidate domain</p><h3>{e(p["name"])}</h3><p>{e(p["expression"])}</p><dl>{definitions}</dl><p class="small">Design references: {source_links(p, lookup)}</p></article>')
-    charts, methods = [], []
+    methods = []
     for c in results['codes']:
-        counts = ' · '.join(f'{label}: {c[key]}' for key, label in zip(STATES, LABELS))
-        eligible = c['present'] + c['absent']
-        segments = ''.join(f'<span class="segment {key}" style="flex-grow:{c[key]}"></span>' for key in STATES if c[key])
-        charts.append(f'''<article class="result-row"><div class="result-label"><h3>{e(c['name'])}</h3><span>{c['present']} / {eligible} eligible</span></div>
-<div class="bar" role="img" aria-label="{e(c['name'] + '. ' + counts)}">{segments}</div><p class="count-line">{e(counts)}</p><p>{e(c['reading'])}</p></article>''')
         methods.append(f'''<details class="method-code"><summary>{e(c['name'])}</summary><p>{e(c['definition'])}</p><p><strong>Interpretive connection:</strong> {e(c['lens'])}. This is not a validated trait mapping.</p><p class="small">{source_links(c, lookup)}</p></details>''')
-    tokens = {'SOURCES':'\n'.join(cards), 'PATTERNS':'\n'.join(patterns), 'CHARTS':'\n'.join(charts), 'CODES':'\n'.join(methods), 'UPDATED':e(results['updated']), 'SOURCE_COUNT':str(len(cards))}
+    chart_outputs = build_charts.build(results, (ROOT / 'charts.template.html').read_text())
+    chart_figures = []
+    takeaways = [
+        'Praise and new framing appeared in all six replies; specific criticism appeared in five. These codes are not opposites or measures of correctness. The acknowledgment row had only one eligible opportunity, not five failures.',
+        'The primary pool contains 42 GPT and 15 Claude replies. A further 21 Claude replies are branch-ambiguous sensitivity observations. Only six of the 57 primary replies received the closer Experiment 2 coding shown above.',
+        'Six of eleven source-recovered GPT conversations contain multiple exported model labels. Grouping a whole conversation under one model would misclassify part of its history. Mode and effort trends remain untested.'
+    ]
+    for chart, takeaway in zip(build_charts.specifications(results), takeaways):
+        chart_figures.append('<figure class="study-figure">' + chart_outputs['docs/' + chart['id'] + '.svg'] + '<figcaption>' + e(takeaway) + '</figcaption></figure>')
+    tokens = {'SOURCES':'\n'.join(cards), 'PATTERNS':'\n'.join(patterns), 'CHARTS':'\n'.join(chart_figures), 'CODES':'\n'.join(methods), 'UPDATED':e(results['updated']), 'SOURCE_COUNT':str(len(cards))}
     tokens.update({f'S_{k.upper()}':str(v) for k,v in results['sample'].items()})
     tokens.update({f'M_{k.upper()}':str(v) for k,v in results['matched'].items() if type(v) is int})
     for key, value in tokens.items():
         template = template.replace('{{' + key + '}}', value)
     if re.search(r'\{\{[A-Z_]+\}\}', template):
         raise ValueError('Unresolved template token')
-    return {'index.html':template, 'docs/RESEARCH.md':'\n'.join(reading)}
+    return {'index.html':template, 'docs/RESEARCH.md':'\n'.join(reading), **chart_outputs}
 
 
 def outputs():

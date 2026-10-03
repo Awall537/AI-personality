@@ -6,6 +6,12 @@
     "SECURITY.md",
     "behavior_lab.py",
     "build_notebook.py",
+    "build_charts.py",
+    "charts.template.html",
+    "docs/behavior-counts.svg",
+    "docs/sample-composition.svg",
+    "docs/model-labels.svg",
+    "docs/charts.html",
     "docs/DATA_BOUNDARY.md",
     "docs/DESIGN.md",
     "docs/EXPERIMENTS.md",
@@ -21,6 +27,7 @@
     "tests/test_behavior_lab.py",
     "tests/test_notebook.py",
     "tests/test_notebook.js",
+    "tests/test_charts.py",
     "tests/test_release_check.py"
   ]
 }

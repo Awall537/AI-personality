@@ -1,0 +1,92 @@
+<div id="personality-evidence-charts">
+  <style>
+    #personality-evidence-charts { color: var(--foreground); }
+    #personality-evidence-charts .evidence-figure { margin: 0 0 36px; }
+    #personality-evidence-charts .evidence-figure h3 { padding-right: 90px; }
+    #personality-evidence-charts .evidence-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 12px 0; }
+    #personality-evidence-charts .evidence-legend span { display: inline-flex; align-items: center; gap: 6px; }
+    #personality-evidence-charts .evidence-legend i { display: inline-block; width: 14px; height: 14px; }
+    #personality-evidence-charts .evidence-svg { display: block; width: 100%; overflow: visible; }
+    #personality-evidence-charts .evidence-svg text { fill: var(--foreground); font-size: 12px; font-weight: 400; }
+    #personality-evidence-charts .series-0 { fill: var(--viz-series-1); background: var(--viz-series-1); }
+    #personality-evidence-charts .series-1 { fill: var(--muted); background: var(--muted); }
+    #personality-evidence-charts .series-2 { fill: var(--viz-series-3); background: repeating-linear-gradient(45deg, transparent 0 3px, var(--viz-series-3) 3px 5px); }
+    #personality-evidence-charts .series-3 { fill: var(--viz-series-4); background: var(--viz-series-4); }
+  </style>
+  <div class="evidence-plots"></div>
+  <script type="application/json" id="personality-chart-data">{{CHART_DATA}}</script>
+  <script>
+  (() => {
+    'use strict';
+    const root = document.getElementById('personality-evidence-charts');
+    const charts = JSON.parse(root.querySelector('#personality-chart-data').textContent);
+    const host = root.querySelector('.evidence-plots');
+    const ns = 'http://www.w3.org/2000/svg';
+    function element(tag, attrs, content) {
+      const node = document.createElementNS(ns, tag);
+      Object.entries(attrs || {}).forEach(([key, value]) => node.setAttribute(key, value));
+      if (content !== undefined) node.textContent = content;
+      return node;
+    }
+    charts.forEach(chart => {
+      const figure = document.createElement('figure'); figure.className = 'evidence-figure';
+      const title = document.createElement('h3'); title.textContent = chart.title; figure.append(title);
+      const subtitle = document.createElement('div'); subtitle.className = 'text-small text-muted'; subtitle.textContent = chart.subtitle; figure.append(subtitle);
+      if (chart.series.length > 1) {
+        const legend = document.createElement('div'); legend.className = 'evidence-legend text-small';
+        chart.series.forEach((name, i) => {
+          if (!chart.rows.some(row => row.values[i])) return;
+          const label = document.createElement('span'); const swatch = document.createElement('i');
+          swatch.className = 'series-' + (chart.id === 'sample-composition' && i === 1 ? 2 : i);
+          swatch.setAttribute('aria-hidden', 'true'); label.append(swatch, document.createTextNode(name)); legend.append(label);
+        }); figure.append(legend);
+      }
+      const svg = element('svg', {class: 'evidence-svg', role: 'img', 'aria-label': chart.title + '. ' + chart.subtitle}); figure.append(svg);
+      const note = document.createElement('figcaption'); note.className = 'text-small text-muted'; note.textContent = chart.footnote; figure.append(note);
+      host.append(figure);
+      function draw() {
+        const width = figure.getBoundingClientRect().width;
+        if (width < 200) return;
+        const left = 64, right = width - 18, top = 32, stride = width < 430 ? 93 : 78;
+        const baseline = top + chart.rows.length * stride, height = baseline + 72;
+        svg.setAttribute('viewBox', `0 0 ${width} ${height}`); svg.setAttribute('height', height);
+        svg.replaceChildren();
+        svg.append(element('title', {}, chart.title));
+        svg.append(element('desc', {}, chart.rows.map(row => row.label + ': ' + row.values.map((v, i) => v + ' ' + chart.series[i]).join(', ')).join('; ')));
+        const defs = element('defs'); const patternId = chart.id + '-page-hatch';
+        const pattern = element('pattern', {id: patternId, width: 7, height: 7, patternUnits: 'userSpaceOnUse'});
+        pattern.append(element('rect', {width: 7, height: 7, fill: 'var(--background)'}));
+        pattern.append(element('path', {d: 'M-1 1L1-1M0 7L7 0M6 8L8 6', stroke: 'var(--viz-series-3)', 'stroke-width': 1.5})); defs.append(pattern); svg.append(defs);
+        const scale = (right - left) / Math.max(1, chart.maximum);
+        const label = (x, y, value, attrs = {}) => element('text', {x, y, ...attrs}, value);
+        svg.append(element('rect', {'data-chart-frame': '', x: left, y: top - 17, width: right - left, height: baseline - top + 17, fill: 'none', stroke: 'var(--border)'}));
+        chart.ticks.filter(t => t <= chart.maximum).forEach(t => {
+          const x = left + t * scale;
+          svg.append(element('line', {x1: x, x2: x, y1: top - 17, y2: baseline, stroke: 'var(--border)', 'stroke-width': 0.5}));
+          svg.append(label(x, baseline + 21, t, {'text-anchor': t === 0 ? 'start' : t === chart.maximum ? 'end' : 'middle'}));
+        });
+        chart.rows.forEach((row, rowIndex) => {
+          const y = top + rowIndex * stride;
+          const rowLabel = label(4, y, row.label); svg.append(rowLabel);
+          const valueLabel = label(right, y + 20, row.note, {'text-anchor': 'end'}); svg.append(valueLabel);
+          let x = left;
+          row.values.forEach((value, i) => {
+            if (!value) return;
+            const hatch = i === 2 || chart.id === 'sample-composition' && i === 1;
+            const bar = element('rect', {x, y: y + 31, width: value * scale, height: 22, fill: hatch ? `url(#${patternId})` : i === 0 ? 'var(--viz-series-1)' : i === 1 ? 'var(--muted)' : 'var(--viz-series-4)', 'data-count': value});
+            bar.append(element('title', {}, row.label + ': ' + value + ' ' + chart.series[i])); svg.append(bar); x += value * scale;
+          });
+          // Text has its own line; guard long labels at narrower supported widths.
+          if (rowLabel.getBBox().width > width - 8) {
+            const words = row.label.split(' '), half = Math.ceil(words.length / 2);
+            rowLabel.textContent = ''; rowLabel.append(element('tspan', {x: 4, dy: -9}, words.slice(0, half).join(' ')), element('tspan', {x: 4, dy: 14}, words.slice(half).join(' ')));
+          }
+        });
+        svg.append(label((left + right) / 2, baseline + 52, chart.unit + ' (count)', {class: 'axis-title', 'data-axis': 'x', 'text-anchor': 'middle'}));
+        svg.append(label(4, 10, chart.id === 'behavior-counts' ? 'Behavior' : chart.id === 'sample-composition' ? 'Provider' : 'Label pattern', {class: 'axis-title', 'data-axis': 'y'}));
+      }
+      new ResizeObserver(draw).observe(figure); draw();
+    });
+  })();
+  </script>
+</div>

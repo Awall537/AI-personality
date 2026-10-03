@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="499" viewBox="0 0 720 499" role="img" aria-labelledby="model-labels-title model-labels-desc">
+<title id="model-labels-title">One chat does not mean one model</title>
+<desc id="model-labels-desc">11 source-recovered GPT conversations. Exported labels do not establish actual backend identity. Multiple model labels: 6 Conversations; No mixed labels observed: 5 Conversations</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><pattern id="model-labels-hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f3e4c9"/><path d="M-2 2L2-2M0 8L8 0M6 10L10 6" stroke="#a56a1f" stroke-width="1"/></pattern></defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172d30">
+<text x="32" y="44" font-size="30" text-anchor="start" font-weight="500">One chat does not mean one model</text>
+<text x="32" y="83" font-size="26" text-anchor="start" font-weight="400">11 source-recovered GPT conversations</text>
+<line x1="64" y1="127" x2="64" y2="357" stroke="#e1e5e9"/>
+<text x="64.0" y="393" font-size="26" text-anchor="middle" font-weight="400">0</text>
+<line x1="264" y1="127" x2="264" y2="357" stroke="#e1e5e9"/>
+<text x="264.0" y="393" font-size="26" text-anchor="middle" font-weight="400">2</text>
+<line x1="464" y1="127" x2="464" y2="357" stroke="#e1e5e9"/>
+<text x="464.0" y="393" font-size="26" text-anchor="middle" font-weight="400">4</text>
+<line x1="664" y1="127" x2="664" y2="357" stroke="#e1e5e9"/>
+<text x="664.0" y="393" font-size="26" text-anchor="middle" font-weight="400">6</text>
+<text x="32" y="145" font-size="26" text-anchor="start" font-weight="500">Multiple model labels</text>
+<text x="664" y="176" font-size="26" text-anchor="end" font-weight="400">6</text>
+<rect data-row="mixed" data-series="0" data-count="6" x="64" y="190" width="600" height="28" fill="#2563a6"/>
+<text x="32" y="251" font-size="26" text-anchor="start" font-weight="500">No mixed labels observed</text>
+<text x="664" y="282" font-size="26" text-anchor="end" font-weight="400">5</text>
+<rect data-row="not-mixed" data-series="0" data-count="5" x="64" y="296" width="500" height="28" fill="#2563a6"/>
+<line x1="64" y1="357" x2="664" y2="357" stroke="#65717c"/>
+<text x="364.0" y="438" font-size="26" text-anchor="middle" font-weight="400">Conversations (count)</text>
+<text x="32" y="482" font-size="24" text-anchor="start" font-weight="400">Exported labels do not establish actual backend identity.</text>
+</g></svg>
