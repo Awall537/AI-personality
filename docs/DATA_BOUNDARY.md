@@ -4,6 +4,8 @@
 
 New generic code, invented synthetic fixtures, tests, methodological documentation, and manually reviewed aggregate summaries. Synthetic examples are authored for this repository, not paraphrases of identifiable private conversations.
 
+The longitudinal report adds reviewed scientific SVG exports. Two scatterplots contain anonymous projected conversation marks with no source IDs, topics, timestamps per mark or reversible crosswalk. These are not source-linked records and do not constitute formal anonymization or differential privacy. The underlying feature table and selection manifests are excluded.
+
 ## Excluded
 
 Raw exports and databases; messages and quotations; conversation titles; message, conversation, account and source identifiers; timestamped row-level observations; source/content hashes; source filenames and local paths; unpublished project material; profiles and sensitive personal information; credentials; private adapters; logs and rating evidence tied to source records.

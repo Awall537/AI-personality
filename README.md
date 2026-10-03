@@ -8,7 +8,15 @@ This repository contains a curated research guide, personality design material, 
 
 ## Start with the research and results
 
-**The charts now display directly below—no download needed.** They use the reviewed historical aggregates, not the synthetic demo. Each chart answers a different question; none is a model ranking or a validated personality profile.
+**Latest: [430 reply longitudinal study with eight charts](docs/LONGITUDINAL.md).** Random samples from 180 GPT and Claude conversations across 2023–2026, with 394 replies in the primary analysis. Open the report directly on GitHub—no download needed. Archive coverage ends in August 2026, not today.
+
+![Latest study: standardized surface-feature profiles by literal GPT export label, not personality scores or model rankings.](docs/longitudinal-model-profiles.svg)
+
+The study finds conversation-local style, substantial overlap, and a provider formatting contrast. It does not establish stable personality types or causal model effects. A wording audit also caught a phrase counter missing newer offer language. [See the timeline, histogram, similarity comparison, cluster plots and methods](docs/LONGITUDINAL.md).
+
+### Earlier pilot charts
+
+The charts below retain the earlier six-reply coding exercise and 78-reply feasibility sample. They are separate studies, not a summary of the new 430-reply sample. Each chart answers a different question; none is a model ranking or a validated personality profile.
 
 ### Compare the behavior profiles
 
@@ -38,7 +46,7 @@ Six of eleven source-recovered GPT conversations contain multiple exported model
 
 - [Curated personality research](docs/RESEARCH.md): nine selected sources, what we borrow, how we propose to use it, and the limits. Big Five/IPIP, Whole Trait Theory, Cybernetic Big Five Theory, CAST, Jungian flexibility, and AI measurement/steering research.
 - [Personality design and material lineage](docs/DESIGN.md): what comes from the owner's curated material, the five-domain pattern map, and the uncovered character-engineering questions.
-- [Experiment results](docs/EXPERIMENTS.md): what the two pilots found and what remains unknown.
+- [Experiment results](docs/EXPERIMENTS.md): the two earlier pilots and the new longitudinal screen.
 - [Methods](docs/METHODS.md): the observable behavior codes actually used—not retroactive Big Five scores.
 
 For the full offline notebook, download this repository with **Code → Download ZIP**, extract it, and open **index.html** in a browser. It includes the same charts plus research filters and explanations. Keep the extracted folder together for links to the Markdown documentation. GitHub renders the SVG charts above, but displays HTML source rather than running the notebook; no public hosting is enabled.
@@ -60,7 +68,7 @@ The example is invented. Its numbers demonstrate the code; they are not historic
 
 Optional developer checks with Node.js: `node tests/test_notebook.js` exercises filter and internal-link logic; `node tests/test_page_charts.js` checks profile/radar toggling, marks, approximate bounds, and saved-state handling at three widths. These use isolated mock elements, not a browser. The profile, radar, and donut images were rendered and visually inspected at 720- and 360-pixel widths. This does not verify the full notebook or the hosted Page runtime; local-file browser preview was blocked in the authoring environment.
 
-The reading guide, viewer, SVG charts, and Page chart fragment are generated from `research/catalog.json`, `research/results.json`, `notebook.template.html`, and `charts.template.html`, using `build_notebook.py` and `build_charts.py`. After a reviewed edit, run `python3 build_notebook.py`, then the checks above. Do not edit generated `index.html`, `docs/RESEARCH.md`, `docs/*.svg`, or `docs/charts.html` directly. All chart values share one aggregate source; the builder does not access the private dataset.
+The earlier-pilot reading guide, viewer, charts and Page chart fragment are generated from `research/catalog.json`, `research/results.json`, `notebook.template.html`, and `charts.template.html`, using `build_notebook.py` and `build_charts.py`. After a reviewed edit, run `python3 build_notebook.py`, then the checks above. Do not edit those generated files directly. Their chart values share one aggregate source; the builder does not access the private dataset. The separate `docs/longitudinal-*.svg` files are reviewed exports from the private longitudinal pipeline and are not rebuilt by this repository's notebook builder; see [the longitudinal report](docs/LONGITUDINAL.md#reproducibility-and-privacy).
 
 ## What it does
 
@@ -76,6 +84,7 @@ It does not ingest proprietary export formats, choose branches, infer hidden mod
 
 1. **Historical variation feasibility:** a bounded private sample established usable reply extraction and model-label coverage. A conversation could contain more than one model label, so conversation identity was not a reliable model identity.
 2. **Task-matched behavioral calibration:** six replies in three approximate request pairs showed that praise and substantive criticism can coexist. Context differences and a single non-blind coder prevent model-effect or reliability claims.
+3. **Longitudinal random sampling:** 430 replies from 180 conversations support measurable surface variation and conversation-local similarity, with overlapping provider distributions and uncertain candidate clusters. Model, date and task remain confounded.
 
 Read [the experiment record](docs/EXPERIMENTS.md), [methods and coding rules](docs/METHODS.md), and [the data boundary](docs/DATA_BOUNDARY.md). Results are exploratory; no model leaderboard is offered.
 

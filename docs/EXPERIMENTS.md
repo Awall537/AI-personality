@@ -1,6 +1,6 @@
 # Experiment record
 
-Updated September 30, 2026. These are exploratory private-data studies with source-free summaries. Synthetic fixtures in this repository are separate demonstrations, not substitutes for historical evidence.
+Updated October 3, 2026. These are exploratory private-data studies with source-free summaries. Synthetic fixtures in this repository are separate demonstrations, not substitutes for historical evidence. The first two pilots below are retained as historical results; the latest study is experiment three.
 
 ## Experiment one: historical variation feasibility
 
@@ -32,6 +32,12 @@ The wording pair contrasted endorsement without a specific criticism against end
 The initiative code was present in every selected reply and did not discriminate within this tiny sample. It needs refinement or more varied opportunities. Most coding concerns visible conversational summaries, not the full linked artifact reviews. Factual claims, file execution, and actual product readiness were not independently verified.
 
 **Outcome:** observable behavioral contrasts and codebook weaknesses, not evidence of stable personality differences between models. No statistical test or reliability coefficient is appropriate for this six-reply, single-coder pass.
+
+## Experiment three: longitudinal random sampling
+
+[Read the eight-chart longitudinal report](LONGITUDINAL.md). Two disjoint random draws yielded 430 replies across 180 conversations and 19 provider-quarter cells. The primary analysis contains 394 replies from 166 conversations; late-GPT proxies and ambiguous Claude branches are sensitivity-only. Coverage runs from 2023 into August 2026, not the present day.
+
+Eight surface features show conversation-local similarity, overlapping provider distributions and a list-formatting contrast in the common time window. Candidate clusters have weak separation and initialization sensitivity. An audit found that a narrow offer-phrase counter missed newer wording, so lexical change must not be treated as disappearance of the underlying behavior. These results do not establish stable personality types, model causality, or equivalence to one baseline.
 
 ## What remains open
 
