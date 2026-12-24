@@ -6,6 +6,7 @@ import unittest
 import build_notebook as notebook
 
 ROOT = Path(__file__).parents[1]
+REPO_FILES = 'https://github.com/Awall537/AI-personality/blob/main/'
 
 
 class Document(HTMLParser):
@@ -85,8 +86,10 @@ class NotebookTests(unittest.TestCase):
         for link in doc.links:
             if link.startswith('#'):
                 self.assertIn(link[1:], doc.ids)
-            elif not link.startswith('https://'):
-                self.assertTrue((ROOT / link).is_file(), link)
+            elif link.startswith(REPO_FILES):
+                self.assertTrue((ROOT / link[len(REPO_FILES):]).is_file(), link)
+            else:
+                self.assertTrue(link.startswith('https://'), link)
 
     def test_offline_no_active_remote_resources(self):
         page = self.build()['index.html']

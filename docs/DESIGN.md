@@ -17,7 +17,7 @@ The pattern map in the viewer is an adaptation of the curated packet's approach.
 
 For each tendency, specify its visible expression, what it helps, how it fails, and a situation that calls for its opposite. An imaginative collaborator should still preserve literal meaning when asked. A structured collaborator should still let an unfinished idea remain unfinished. A challenging collaborator should not turn every interaction into a debate.
 
-The [reading guide](RESEARCH.md) and [offline viewer](../index.html#design) contain five candidate domains: interactional activation, relational stance, structure and follow-through, response reactivity, and openness and generativity. These are design labels, not renamed validated scales. Response reactivity describes output behavior, not felt emotion.
+The [reading guide](RESEARCH.md) and [live notebook](https://awall537.github.io/AI-personality/#design) contain five candidate domains: interactional activation, relational stance, structure and follow-through, response reactivity, and openness and generativity. These are design labels, not renamed validated scales. Response reactivity describes output behavior, not felt emotion.
 
 ## The next test to prepare
 

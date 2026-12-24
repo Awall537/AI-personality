@@ -6,6 +6,8 @@ The practical aim is to engineer a collaborator with a recognizable character: i
 
 This repository contains a curated research guide, personality design material, an offline results notebook, a portable analysis kernel, synthetic examples, tests, and methods. It does **not** contain the private conversation dataset, source-linked observations, transcripts, personal profiles, or raw exports. It is not a trained personality model or a validated personality test.
 
+**[Open the live notebook](https://awall537.github.io/AI-personality/)** for the designed, readable version of the earlier pilots and research guide.
+
 ## Start with the research and results
 
 **Latest: [430 reply longitudinal study with eight charts](docs/LONGITUDINAL.md).** Random samples from 180 GPT and Claude conversations across 2023–2026, with 394 replies in the primary analysis. Open the report directly on GitHub—no download needed. Archive coverage ends in August 2026, not today.
@@ -49,7 +51,7 @@ Six of eleven source-recovered GPT conversations contain multiple exported model
 - [Experiment results](docs/EXPERIMENTS.md): the two earlier pilots and the new longitudinal screen.
 - [Methods](docs/METHODS.md): the observable behavior codes actually used—not retroactive Big Five scores.
 
-For the full offline notebook, download this repository with **Code → Download ZIP**, extract it, and open **index.html** in a browser. It includes the same charts plus research filters and explanations. Keep the extracted folder together for links to the Markdown documentation. GitHub renders the SVG charts above, but displays HTML source rather than running the notebook; no public hosting is enabled.
+The full notebook is live at [awall537.github.io/AI-personality](https://awall537.github.io/AI-personality/). It includes the same pilot charts plus research filters and explanations. GitHub shows HTML files as source code, so use the live link rather than opening **index.html** here. To read it offline, choose **Code → Download ZIP**, extract it, and open **index.html** in a browser; its links to the documentation need a connection.
 
 The notebook connects research → methods → findings → candidate personality designs. It contains reviewed source-free aggregates, not transcripts, row-level observations or an invented model leaderboard.
 
