@@ -2,6 +2,7 @@
   "schema": 1,
   "files": [
     ".gitignore",
+    "LICENSE",
     "README.md",
     "SECURITY.md",
     "behavior_lab.py",

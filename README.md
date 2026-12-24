@@ -96,4 +96,4 @@ Only generic code, invented fixtures, and manually reviewed source-free summarie
 
 Started September 2026. Project direction and research questions: the repository owner. Code, documentation, and initial exploratory coding: AI-assisted. No independent rating reliability study has been completed. Changes to the code are tested with synthetic fixtures; the private study itself is not independently reproducible from this repository.
 
-No open-source license has been selected. Do not interpret repository access as a grant to redistribute the owner's private materials. Public visibility, licensing, and any data release require separate decisions.
+Released under the [MIT License](LICENSE), which covers the code, documentation, charts and aggregate results in this repository. It does not cover the private conversations behind the study, which are not here, or the linked third-party papers. Any data release would be a separate decision.

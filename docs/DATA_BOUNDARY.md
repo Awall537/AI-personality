@@ -20,7 +20,7 @@ No raw dataset is released or offered for download. No dataset URL, private arch
 
 ## Before each repository update
 
-1. Review the exact files and diff. Keep the repository private unless separately approved.
+1. Review the exact files and diff. This repository is public: treat every push as publication, including its commit history.
 2. Run tests and the explicit allowlist/leak-pattern checker.
 3. Inspect all new examples and narratives manually for private context, third-party material, unsupported claims and rights issues.
 4. Confirm that no historical-data file, private receipt, local adapter, identifier map or credential is included.
